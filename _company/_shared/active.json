@@ -2,36 +2,81 @@
   "_migrated": true,
   "_migrated_v2": true,
   "secretary": {
-    "activatedAt": "2026-09-20T11:20:53.767Z",
+    "activatedAt": "2026-09-20T11:33:24.176Z",
     "seeded": true
   },
   "youtube": {
-    "activatedAt": "2026-09-20T11:20:53.767Z",
+    "activatedAt": "2026-09-20T11:33:24.176Z",
     "seeded": true
   },
   "writer": {
-    "activatedAt": "2026-09-20T11:20:53.767Z",
+    "activatedAt": "2026-09-20T11:33:24.176Z",
     "seeded": true
   },
   "designer": {
-    "activatedAt": "2026-09-20T11:20:53.767Z",
+    "activatedAt": "2026-09-20T11:33:24.176Z",
     "seeded": true
   },
   "instagram": {
-    "activatedAt": "2026-09-20T11:20:53.767Z",
+    "activatedAt": "2026-09-20T11:33:24.176Z",
     "seeded": true
   },
   "business": {
-    "activatedAt": "2026-09-20T11:20:53.767Z",
+    "activatedAt": "2026-09-20T11:33:24.176Z",
     "seeded": true
   },
   "developer": {
-    "activatedAt": "2026-09-20T11:20:53.767Z",
+    "activatedAt": "2026-09-20T11:33:24.176Z",
     "seeded": true
   },
   "researcher": {
-    "activatedAt": "2026-09-20T11:20:53.767Z",
+    "activatedAt": "2026-09-20T11:33:24.176Z",
     "seeded": true
   },
-  "_migrated_v3": true
+  "_migrated_v3": true,
+  "accountant": {
+    "activatedAt": "2026-11-30T04:07:49.142Z",
+    "seeded": true
+  },
+  "marketer": {
+    "activatedAt": "2026-11-30T04:07:49.142Z",
+    "seeded": true
+  },
+  "image": {
+    "activatedAt": "2026-11-30T04:07:49.142Z",
+    "seeded": true
+  },
+  "motion": {
+    "activatedAt": "2026-11-30T04:07:49.142Z",
+    "seeded": true
+  },
+  "videoMotion": {
+    "activatedAt": "2026-11-30T04:07:49.142Z",
+    "seeded": true
+  },
+  "slides": {
+    "activatedAt": "2026-11-30T04:07:49.142Z",
+    "seeded": true
+  },
+  "three": {
+    "activatedAt": "2026-11-30T04:07:49.142Z",
+    "seeded": true
+  },
+  "productPhoto": {
+    "activatedAt": "2026-11-30T04:07:49.142Z",
+    "seeded": true
+  },
+  "localizer": {
+    "activatedAt": "2026-11-30T04:07:49.142Z",
+    "seeded": true
+  },
+  "analyst": {
+    "activatedAt": "2026-11-30T04:07:49.142Z",
+    "seeded": true
+  },
+  "xr": {
+    "activatedAt": "2026-11-30T04:07:49.142Z",
+    "seeded": true
+  },
+  "_migrated_v4": true
 }
