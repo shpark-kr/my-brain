@@ -22,7 +22,7 @@ PKG_NAME = "connect-ai-accountant"
 BIN_REL = "bin/cli.mjs"
 SUBCMD = json.loads("[\"checklist\"]")
 ARGS_SPEC = json.loads("[{\"type\":\"pos\",\"key\":\"PERIOD\"}]")
-CWD_FROM_KEY = None
+CWD_FROM_KEY = "WORKSPACE_DIR"
 CONFIG_PATH = os.path.join(HERE, f"{TOOL_NAME}.json")
 
 PROJECT_ROOT_CANDIDATES = [
@@ -138,6 +138,9 @@ def main():
     env["FORCE_COLOR"] = "0"
     env["NO_COLOR"] = "1"
     env["PYTHONIOENCODING"] = "utf-8"
+    if PKG_NAME == "connect-ai-marketer":
+        env["CONNECT_AI_MARKETER_HOME"] = "C:/Data/Project/connect-ai/out/marketer"
+        env["CONNECT_AI_BROWSER"] = "ego"
 
     print(f"▶ {PKG_NAME}: {' '.join(cli_args) if cli_args else '(default)'}")
     proc = subprocess.run(

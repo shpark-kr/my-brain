@@ -17,7 +17,7 @@ Remotion, FFmpeg, 얼굴·신체·손 감지 모델 및 자막 분석 환경을 
 - `source`: `packages/agents/connect-ai-video-motion`
 
 ### `vm_analyze` (🔍 화자·자막 분석)
-토킹헤드 영상에서 발화 타임스탬프와 얼굴·몸·손 영역을 측정하여 안전 여백을 계산합니다.
+토킹헤드 영상 프로젝트(input/ 안에 mp4 배치)에서 발화 타임스탬프와 얼굴·몸·손 영역을 측정하여 안전 여백을 계산합니다.
 
 - `enabled`: true
 - `source`: `packages/agents/connect-ai-video-motion`

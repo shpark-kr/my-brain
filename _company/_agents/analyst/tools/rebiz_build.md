@@ -11,4 +11,5 @@
 |---|---|
 | `REPORT_JSON` | 📄 report.json 경로 — 참고할 사업 해부 리포트 경로 |
 | `MY_TOPIC` | 💡 내 사업 주제 — 예: 1인 크리에이터용 AI 세무 자동화 |
-| `OUT_DIR` | 📁 출력 폴더 — 기본: 결과물/my_biz_site |
+| `OUT_DIR` | 📁 출력 폴더 — 기본: C:\Data\Project\connect-ai\out\analyst\my_biz_site |
+| `EXTRA_ARGS` | ⚙️ 덮어쓰기 옵션 — 기존 폴더에 재생성 시 --force 유지 |

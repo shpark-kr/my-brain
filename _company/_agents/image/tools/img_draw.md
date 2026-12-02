@@ -12,5 +12,7 @@
 | `PROMPT` | 🎨 그릴 내용 — 예: 따뜻한 아침 햇살이 비치는 미니멀 카페 테이블 |
 | `PLATFORMS` | 📐 플랫폼 규격 — naver_blog,threads,instagram_feed,x,linkedin,youtube_thumb,shorts |
 | `STYLE` | 🖌️ 스타일 프리셋 — 기본: connect-ai-lab |
+| `ENGINE` | ⚙️ 생성 엔진 |
+| `OUT_DIR` | 📁 출력 폴더 — 기본: C:\Data\Project\connect-ai\out\image\draw_out |
 | `COUNT` | 🔢 생성 장수 — 기본: 1 |
-| `EXTRA_ARGS` | ⚙️ 추가 옵션 — 선택 사항 |
+| `EXTRA_ARGS` | ⚙️ 추가 옵션 — 기본: --no-open |

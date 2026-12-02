@@ -22,7 +22,7 @@ PKG_NAME = "connect-ai-three"
 BIN_REL = "bin/cli.mjs"
 SUBCMD = json.loads("[\"new\"]")
 ARGS_SPEC = json.loads("[{\"type\":\"pos\",\"key\":\"PROMPT\",\"required\":true},{\"type\":\"extra\",\"key\":\"EXTRA_ARGS\"}]")
-CWD_FROM_KEY = None
+CWD_FROM_KEY = "WORK_DIR"
 CONFIG_PATH = os.path.join(HERE, f"{TOOL_NAME}.json")
 
 PROJECT_ROOT_CANDIDATES = [
@@ -138,6 +138,9 @@ def main():
     env["FORCE_COLOR"] = "0"
     env["NO_COLOR"] = "1"
     env["PYTHONIOENCODING"] = "utf-8"
+    if PKG_NAME == "connect-ai-marketer":
+        env["CONNECT_AI_MARKETER_HOME"] = "C:/Data/Project/connect-ai/out/marketer"
+        env["CONNECT_AI_BROWSER"] = "ego"
 
     print(f"▶ {PKG_NAME}: {' '.join(cli_args) if cli_args else '(default)'}")
     proc = subprocess.run(

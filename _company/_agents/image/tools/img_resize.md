@@ -11,4 +11,5 @@
 |---|---|
 | `PHOTO_PATH` | 🖼️ 원본 이미지 경로 — 리사이즈할 이미지 파일 경로 |
 | `PLATFORMS` | 📐 출력 규격 — 예: shorts,instagram_feed,x |
+| `OUT_DIR` | 📁 출력 폴더 — 기본: C:\Data\Project\connect-ai\out\image\resize_out |
 | `EXTRA_ARGS` | ⚙️ 모드 옵션 — AI 확장: --extend / 여백 유지: --contain |

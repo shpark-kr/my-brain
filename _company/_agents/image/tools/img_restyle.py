@@ -21,7 +21,7 @@ TOOL_NAME = "img_restyle"
 PKG_NAME = "connect-ai-image"
 BIN_REL = "bin/cli.mjs"
 SUBCMD = json.loads("[\"restyle\"]")
-ARGS_SPEC = json.loads("[{\"type\":\"pos\",\"key\":\"PHOTO_PATH\",\"required\":true},{\"type\":\"opt\",\"flag\":\"--style\",\"key\":\"STYLE\"}]")
+ARGS_SPEC = json.loads("[{\"type\":\"pos\",\"key\":\"PHOTO_PATH\",\"required\":true},{\"type\":\"opt\",\"flag\":\"--style\",\"key\":\"STYLE\"},{\"type\":\"opt\",\"flag\":\"--engine\",\"key\":\"ENGINE\"},{\"type\":\"opt\",\"flag\":\"--out\",\"key\":\"OUT_DIR\"},{\"type\":\"extra\",\"key\":\"EXTRA_ARGS\"}]")
 CWD_FROM_KEY = None
 CONFIG_PATH = os.path.join(HERE, f"{TOOL_NAME}.json")
 
@@ -138,6 +138,9 @@ def main():
     env["FORCE_COLOR"] = "0"
     env["NO_COLOR"] = "1"
     env["PYTHONIOENCODING"] = "utf-8"
+    if PKG_NAME == "connect-ai-marketer":
+        env["CONNECT_AI_MARKETER_HOME"] = "C:/Data/Project/connect-ai/out/marketer"
+        env["CONNECT_AI_BROWSER"] = "ego"
 
     print(f"▶ {PKG_NAME}: {' '.join(cli_args) if cli_args else '(default)'}")
     proc = subprocess.run(

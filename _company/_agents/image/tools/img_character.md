@@ -12,3 +12,6 @@
 | `CHAR_SPEC` | 📄 캐릭터 정의(.json) — 캐릭터 설정 JSON 파일 경로 |
 | `SCENES` | 🎬 장면 목록 — 세미콜론(;)으로 구분. 예: 카페 문 열기; 라떼아트 붓기 |
 | `PLATFORMS` | 📐 플랫폼 규격 — 기본: instagram_feed |
+| `ENGINE` | ⚙️ 생성 엔진 |
+| `OUT_DIR` | 📁 출력 폴더 — 기본: C:\Data\Project\connect-ai\out\image\character_out |
+| `EXTRA_ARGS` | ⚙️ 추가 옵션 — 기본: --no-open |

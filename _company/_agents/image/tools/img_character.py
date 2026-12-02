@@ -21,7 +21,7 @@ TOOL_NAME = "img_character"
 PKG_NAME = "connect-ai-image"
 BIN_REL = "bin/cli.mjs"
 SUBCMD = json.loads("[\"character\"]")
-ARGS_SPEC = json.loads("[{\"type\":\"pos\",\"key\":\"CHAR_SPEC\",\"required\":true},{\"type\":\"opt\",\"flag\":\"--scenes\",\"key\":\"SCENES\"},{\"type\":\"opt\",\"flag\":\"--for\",\"key\":\"PLATFORMS\"}]")
+ARGS_SPEC = json.loads("[{\"type\":\"pos\",\"key\":\"CHAR_SPEC\",\"required\":true},{\"type\":\"opt\",\"flag\":\"--scenes\",\"key\":\"SCENES\"},{\"type\":\"opt\",\"flag\":\"--for\",\"key\":\"PLATFORMS\"},{\"type\":\"opt\",\"flag\":\"--engine\",\"key\":\"ENGINE\"},{\"type\":\"opt\",\"flag\":\"--out\",\"key\":\"OUT_DIR\"},{\"type\":\"extra\",\"key\":\"EXTRA_ARGS\"}]")
 CWD_FROM_KEY = None
 CONFIG_PATH = os.path.join(HERE, f"{TOOL_NAME}.json")
 
@@ -138,6 +138,9 @@ def main():
     env["FORCE_COLOR"] = "0"
     env["NO_COLOR"] = "1"
     env["PYTHONIOENCODING"] = "utf-8"
+    if PKG_NAME == "connect-ai-marketer":
+        env["CONNECT_AI_MARKETER_HOME"] = "C:/Data/Project/connect-ai/out/marketer"
+        env["CONNECT_AI_BROWSER"] = "ego"
 
     print(f"▶ {PKG_NAME}: {' '.join(cli_args) if cli_args else '(default)'}")
     proc = subprocess.run(

@@ -21,7 +21,7 @@ TOOL_NAME = "vm_analyze"
 PKG_NAME = "connect-ai-video-motion"
 BIN_REL = "bin/cli.mjs"
 SUBCMD = json.loads("[\"analyze\"]")
-ARGS_SPEC = json.loads("[{\"type\":\"pos\",\"key\":\"VIDEO_PATH\",\"required\":true},{\"type\":\"extra\",\"key\":\"EXTRA_ARGS\"}]")
+ARGS_SPEC = json.loads("[{\"type\":\"pos\",\"key\":\"PROJECT_DIR\",\"required\":true},{\"type\":\"extra\",\"key\":\"EXTRA_ARGS\"}]")
 CWD_FROM_KEY = None
 CONFIG_PATH = os.path.join(HERE, f"{TOOL_NAME}.json")
 
@@ -138,6 +138,9 @@ def main():
     env["FORCE_COLOR"] = "0"
     env["NO_COLOR"] = "1"
     env["PYTHONIOENCODING"] = "utf-8"
+    if PKG_NAME == "connect-ai-marketer":
+        env["CONNECT_AI_MARKETER_HOME"] = "C:/Data/Project/connect-ai/out/marketer"
+        env["CONNECT_AI_BROWSER"] = "ego"
 
     print(f"▶ {PKG_NAME}: {' '.join(cli_args) if cli_args else '(default)'}")
     proc = subprocess.run(

@@ -10,4 +10,5 @@ Three.js가 내장된 Meta Quest AR/VR 및 모바일·PC 겸용 WebXR 앱 프로
 | 필드 | 설명 |
 |---|---|
 | `TEMPLATE` | 📦 스타터 템플릿 |
-| `PROJECT_DIR` | 📁 생성할 프로젝트 폴더 — 기본: 결과물/xr_showroom |
+| `PROJECT_DIR` | 📁 생성할 프로젝트 폴더 — 기본: C:\Data\Project\connect-ai\out\xr\showroom |
+| `EXTRA_ARGS` | ⚙️ 덮어쓰기 옵션 — 기존 폴더에 재초기화 시 --force 유지 |
