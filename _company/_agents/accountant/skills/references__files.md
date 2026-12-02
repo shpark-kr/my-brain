@@ -1,0 +1,68 @@
+# Files and settings
+
+## accountant.json
+
+```json
+{
+  "entities": [
+    {"id": "studio", "name": "내 개인사업자 이름", "type": "개인일반", "fiscalYearEnd": 12, "cards": ["5678"], "accounts": ["1122"], "default": true},
+    {"id": "corp", "name": "내 법인 이름", "type": "법인", "fiscalYearEnd": 12, "cards": ["9012"], "accounts": ["3344"]}
+  ],
+  "ownNames": ["대표 이름", "사업체 이름"],
+  "matchDays": 3,
+  "fx": {"USD": 1400},
+  "rules": [{"account": "소모품비", "words": ["가게 이름"]}],
+  "holidays": ["2027-02-08"],
+  "sources": [
+    {"kind": "card", "entity": "studio", "company": "KB국민카드", "last4": "5678", "hometax": true},
+    {"kind": "bank", "entity": "studio", "company": "카카오뱅크", "last4": "1122"},
+    {"kind": "pay", "entity": "studio", "company": "토스페이"}
+  ],
+  "profile": {"studio": {"industryGroup": "다", "lastYearRevenue": 62000000, "books": "간편장부", "yellowUmbrella": false, "cardSales": true, "bizCardsRegistered": true, "startedOn": "2024-03-04", "region": "수도권", "youthFounder": true}}
+}
+```
+
+- `type`: 개인일반 (일반과세자), 개인간이 (간이과세자), 법인.
+- `about`: one line about the business, shown under its name on the page (optional).
+- `sample`: true only for invented data; the page then says 가상 예시 데이터.
+- `sincere`: true if the business is a 성실신고확인 대상 (the calendar moves 종합소득세 to 6/30 and 법인세 one month later).
+- `cards`, `accounts`: the **last 4 digits** only. Longer numbers are refused.
+- `ownNames`: bank transfers to or from these names are marked INTERNAL (not an expense).
+- `fx`: only used when a card row has no foreign amount column; matches made with it are marked FX_ESTIMATE.
+- `rules`: your own first guess at the account for a merchant word. Checked before the built-in list.
+- `holidays`: lunar holidays and substitute holidays for the calendar (the kit knows only the fixed solar ones).
+- `sources`: what you use, for the 자료 모으기 checklist (`gather`). `kind` card · bank · pay, `entity` (business id), `company`, `last4` (4 digits only), `hometax: true` for a card registered on 홈택스 as 사업용 카드. Cards and accounts listed under `entities` but not here still show up, without a company name.
+- `profile` (optional, per business id): what `savings` needs to check programs against your numbers. `industryGroup` 가 · 나 · 다 (업종 구분, for 간편장부 / 성실신고 thresholds), `lastYearRevenue`, `books` 간편장부 · 복식부기, `yellowUmbrella` (노란우산공제 가입), `cardSales` (카드·현금영수증 매출이 있어요), `bizCardsRegistered`, `startedOn`, `region`, `youthFounder`. Leave a field `null` if you don't know: the program then says 정보가 더 필요해요.
+- Which business a row belongs to: the `inbox/<id>/` folder it is in, else the card / account last 4 digits, else the entity with `"default": true`.
+
+## Output (out/)
+
+| File | What |
+|---|---|
+| `out/<period>/비용표_<period>.xlsx` | 요약 · 지출 · 수입 · 증빙 · 확인필요 · 파일 sheets, black × gold for the screen |
+| `out/<period>/비용표_<period>_인쇄용.xlsx` | the same sheets on white, landscape, header row repeated: for printing and for the 세무사 |
+| `out/<period>/증빙없는돈_세무사질문_<period>.md` | 증빙 없는 돈 (no proof yet), programs checked on your numbers as questions, 세법 소식, all with sources |
+| `out/<period>/자료체크_<period>.md` | the 자료 모으기 checklist: per business, 홈택스 / 카드사 / 은행 / 간편결제 / 메일, where each comes from, how to get it, 받음 or 아직 |
+| `out/<period>/대시보드_<period>.html` | the dashboard: 12 months of charts (category, trend, per business, card / bank / 현금영수증, fixed vs variable, top merchants, monthly payments, VAT picture, D-day calendar, proof coverage, 증빙 없는 돈). Tabs per business, a white print version, works offline (Apache ECharts inline). Written by `month` and `dashboard` |
+| `out/<period>/stage.html` | 10 full-screen scenes of the month (keys 0–9, A, F) |
+| `out/<period>/지출_<period>.csv` | the 지출 sheet as CSV |
+| `out/<period>/빠진자료_<period>.md` | missing files, why, where to get them, where to put them |
+| `out/<period>/절세점검_<period>.md` | the checklist with sources |
+| `out/<period>/index.html` | the one-page report: per business totals, 확인할 것, 빠진 자료, 세무사님께 보낼 것, questions, dates. Every count is the number of rows it shows |
+| `out/세무사_전달_<name>_<period>/` + `.zip` | 00_읽어주세요.md, 01_비용표.xlsx (black, screen), 01_비용표_<period>_인쇄용.xlsx (white, print), 02_증빙/ (renamed date_seller_amount), 03_원본자료/, 03_확인필요.csv, 04_빠진자료.md |
+| `ledger/records.json` | every imported row (masked card / account numbers) |
+
+## Kinds of rows
+
+card (카드사 내역) · bank (계좌) · tax-invoice (전자세금계산서) · cash-receipt (현금영수증) · biz-card (홈택스 사업용카드 자료) · receipt (mail, PDF, photo).
+Card and bank rows are the payments. Receipts, 세금계산서 and 현금영수증 are evidence and get matched to them (same amount, within `matchDays` days; 세금계산서 within 45 days; foreign receipts by the card's foreign amount).
+
+## Card and bank files (import)
+
+The kit reads the bytes, not the file name: a real Excel 97 `.xls`, an `.xlsx` named `.xls`, an HTML table saved as `.xls` or `.html` (mail statements), Excel 2003 XML, CSV / TSV (UTF-8 or EUC-KR).
+Named layouts it recognizes from the header row (the `import` output says which one, and where the column names came from): 홈택스 전자(세금)계산서 목록, 홈택스 사업용 신용카드, KB국민카드 명세서, 현대카드 메일 명세서, 롯데카드, 하나카드, IBK 법인카드, 토스뱅크, IBK기업은행, 우리은행 방식 (찾으신금액 / 맡기신금액), 뱅크샐러드 내보내기. Anything else is matched by column names (이용일자, 가맹점명, 이용금액, 출금액 ...).
+Details it handles: the year from a title like "2026년 01월 명세서" for dates printed as "12.30" (a December line on a January statement is last year), discount lines under a purchase (no date, negative amount), 취소여부 Y, a foreign amount on the merchant name ("SHOP,USD:28.00"), the buyer name on 매출 세금계산서, and no counterparty account number from bank files.
+
+## Tax rules (rules/)
+
+`rules/<year>.json` ships with the kit: each rule has `sources` (law.go.kr, nts.go.kr, mofe.go.kr only), `quote`, `verified`, and the file has `checked`, `deadlines` (국세청 세무일정), `changes` and `unverified`. `law apply --ok` writes your updates into `<workspace>/rules/<year>.json`, which wins rule by rule.

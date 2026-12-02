@@ -82,3 +82,44 @@ Vercel/Netlify/Cloudflare 배포 (deploy --prod는 항상 승인)
 ---
 
 _레벨을 어떻게 골라야 할지 모르겠다면 `2 (Draft)`가 안전한 시작점입니다._
+
+---
+
+## 📦 connect-ai-developer 통합 스킬
+
+### `dev_setup` (🛠️ 스택·결제 설계)
+판매 유형·고객 지역·예산·호스팅 조건에 맞는 결제사·DB·스토리지 조합을 추천하고 프로젝트를 설계합니다.
+
+- `enabled`: true
+- `source`: `packages/agents/connect-ai-developer`
+
+### `dev_compare` (🃏 결제·DB 비교카드)
+결제사(토스·Polar·Paddle·PayPal·Stripe) 및 22종 DB·8종 파일 스토리지 스펙·수수료 비교 카드를 조회합니다.
+
+- `enabled`: true
+- `source`: `packages/agents/connect-ai-developer`
+
+### `dev_check` (🛡️ 배포 전 보안 점검)
+라이브 키 노출, .env Git 포함, 열린 DB 보안 규칙, RLS 미적용, 프론트 시크릿 유출을 자동 검사합니다.
+
+- `enabled`: true
+- `source`: `packages/agents/connect-ai-developer`
+
+### `dev_keys` (🔑 환경변수·키 점검)
+프로젝트의 .env 키 설정 상태(테스트/라이브 구분 및 누락 키)를 안전하게 점검합니다.
+
+- `enabled`: true
+- `source`: `packages/agents/connect-ai-developer`
+
+### `dev_github` (🐙 GitHub 상태·연동)
+GitHub 로그인, 현재 브랜치, 원격 저장소 및 오픈 PR 상태를 확인합니다.
+
+- `enabled`: true
+- `source`: `packages/agents/connect-ai-developer`
+
+### `dev_doctor` (🩺 개발 환경 진단)
+Node, Git, GitHub CLI, 결제/배포 도구 준비 상태를 종합 진단합니다.
+
+- `enabled`: true
+- `source`: `packages/agents/connect-ai-developer`
+

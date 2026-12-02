@@ -54,3 +54,56 @@ _⚠️ 이 에이전트의 도구는 모두 로드맵 단계입니다. 현재 L
 ---
 
 _레벨을 어떻게 골라야 할지 모르겠다면 `2 (Draft)`가 안전한 시작점입니다._
+
+---
+
+## 📦 connect-ai-writer 통합 스킬
+
+### `writer_research` (🔎 출처·팩트 리서치)
+주제에 대한 최신 출처와 날짜가 담긴 팩트시트(Fact Sheet)를 자동 리서치합니다.
+
+- `enabled`: true
+- `source`: `packages/agents/connect-ai-writer`
+
+### `writer_trends` (📈 키워드 트렌드)
+구글 트렌드·검색 자동완성·위키백과 조회수 기반으로 지금 사람들이 찾는 키워드를 분석합니다.
+
+- `enabled`: true
+- `source`: `packages/agents/connect-ai-writer`
+
+### `writer_start` (✍️ 멀티플랫폼 초안)
+영상·자막(.srt)·메모 파일 하나로 스레드·네이버블로그·X·링크드인·인스타 초안과 브리프를 생성합니다.
+
+- `enabled`: true
+- `source`: `packages/agents/connect-ai-writer`
+
+### `writer_build` (🖼️ 글·이미지 빌드)
+작성된 post.md를 카드 이미지·품질 검수·preview.html·복사용 텍스트(post.txt)로 빌드합니다.
+
+- `enabled`: true
+- `source`: `packages/agents/connect-ai-writer`
+
+### `writer_plan` (🎯 제목·후크 기획)
+독자 클릭을 끌어내는 제목과 첫 문장(후크) 후보를 기획하고 점수를 매깁니다.
+
+- `enabled`: true
+- `source`: `packages/agents/connect-ai-writer`
+
+### `writer_humanize` (✨ 번역투·AI티 제거)
+한국어 번역투 및 AI 작성 티가 나는 표현을 탐지하고 사실 보존 여부를 검증합니다.
+
+- `enabled`: true
+- `source`: `packages/agents/connect-ai-writer`
+
+### `writer_check` (✅ 팩트·수치 추적)
+글 속 모든 숫자·인용문·증감 표현이 원본 소스와 정확히 일치하는지 역추적 검수합니다.
+
+- `enabled`: true
+- `source`: `packages/agents/connect-ai-writer`
+
+### `writer_story` (📖 동화·그림책 제작)
+연령과 주제에 맞춰 코드 일러스트가 포함된 인쇄용 동화책(HTML/PDF)을 제작합니다.
+
+- `enabled`: true
+- `source`: `packages/agents/connect-ai-writer`
+
