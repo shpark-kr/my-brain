@@ -1,0 +1,105 @@
+{
+  "version": "1.0.0",
+  "locked": true,
+  "updatedAt": "2026-12-03",
+  "changePolicy": "사용자의 명시적 규칙 변경 지시가 있기 전까지 루트 폴더·카테고리·명명 규칙을 변경할 수 없습니다.",
+  "lockedOutputRoot": "C:\\Data\\Project\\connect-ai\\결과물",
+  "categories": [
+    {
+      "id": "01_전략_리서치",
+      "agents": [
+        "ceo",
+        "secretary",
+        "researcher",
+        "analyst"
+      ],
+      "desc": "전사 전략, 브리핑, 시장/트렌드 리서치, 경쟁사 URL 사업 해부"
+    },
+    {
+      "id": "02_재무_매출_세무",
+      "agents": [
+        "business",
+        "accountant"
+      ],
+      "desc": "수익화/KPI, PayPal 매출 분석, 홈택스·영수증·월별 세무 결산"
+    },
+    {
+      "id": "03_콘텐츠_글쓰기_번역",
+      "agents": [
+        "writer",
+        "localizer",
+        "marketer",
+        "instagram"
+      ],
+      "desc": "블로그·스레드·X·인스타 원고, 다국어 현지화, 소셜 리스닝·벤치마크"
+    },
+    {
+      "id": "04_디자인_이미지_상품",
+      "agents": [
+        "designer",
+        "image",
+        "productPhoto"
+      ],
+      "desc": "UI/UX 디자인 시스템, 멀티플랫폼 이미지·시리즈, 쿠팡/스마트스토어 상품 사진"
+    },
+    {
+      "id": "05_영상_모션_사운드",
+      "agents": [
+        "youtube",
+        "motion",
+        "videoMotion",
+        "editor"
+      ],
+      "desc": "유튜브 기획/분석, 대본 모션그래픽, 토킹헤드 그래픽 합성, BGM"
+    },
+    {
+      "id": "06_발표_슬라이드",
+      "agents": [
+        "slides"
+      ],
+      "desc": "모션 PPTX, 브라우저 발표 덱, 원페이지 발표 웹사이트"
+    },
+    {
+      "id": "07_개발_웹_3D_XR",
+      "agents": [
+        "developer",
+        "three",
+        "xr"
+      ],
+      "desc": "자가진단 웹퍼널·웹앱, Three.js 3D 웹/영상, Meta Quest WebXR 앱"
+    },
+    {
+      "id": "99_아카이브",
+      "agents": [],
+      "desc": "완료 프로젝트 및 구버전 보관 전용"
+    }
+  ],
+  "folderRules": {
+    "allowArbitraryRootFolders": false,
+    "monthlySubfolderFormat": "YYYY-MM",
+    "packageSubfolderFormat": "YYYYMMDD_<agentId>_<topicSlug>",
+    "maxDepthInsideOutputRoot": 4
+  },
+  "fileRules": {
+    "singleFileFormat": "YYYYMMDD_<agentId>_<topic>_v<N>.<ext>",
+    "forbiddenChars": [
+      "\\",
+      "/",
+      ":",
+      "*",
+      "?",
+      "\"",
+      "<",
+      ">",
+      "|",
+      " "
+    ],
+    "forbiddenWords": [
+      "final_final",
+      "진짜최종",
+      "temp",
+      "test"
+    ],
+    "versioning": "수정본 생성 시 _v1 -> _v2 -> _v3 순차 증가 (기존 확정본 임의 덮어쓰기 금지)"
+  }
+}

@@ -139,7 +139,7 @@ def main():
     env["NO_COLOR"] = "1"
     env["PYTHONIOENCODING"] = "utf-8"
     if PKG_NAME == "connect-ai-marketer":
-        env["CONNECT_AI_MARKETER_HOME"] = "C:/Data/Project/connect-ai/out/marketer"
+        env["CONNECT_AI_MARKETER_HOME"] = "C:/Data/Project/connect-ai/결과물/03_콘텐츠_글쓰기_번역/marketer"
         env["CONNECT_AI_BROWSER"] = "ego"
 
     print(f"▶ {PKG_NAME}: {' '.join(cli_args) if cli_args else '(default)'}")
