@@ -1,0 +1,98 @@
+{
+  "entries": [
+    {
+      "id": "daily_briefing_0900",
+      "label": "매일 모닝 브리핑 (21명 상태·우선순위 3건)",
+      "action": "briefing",
+      "hour": 9,
+      "minute": 0,
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "enabled": true
+    },
+    {
+      "id": "mwf_media_factory_1000",
+      "label": "월·수·금 5대주제 원소스 멀티유즈 (글+이미지+자막+모션)",
+      "action": "dispatch",
+      "prompt": "온현 5대 주제(건강·피부·다이어트·관절·AI) 중 오늘 가장 검색 수요가 높은 1개 주제를 선정해 writer가 블로그·스레드·X 초안을 쓰고, image가 플랫폼별 이미지를, videoMotion이 vm_subtitle로 4060 가독성 SRT 자막을, motion이 9:16 숏폼 모션 스토리보드를 고정 결과물 폴더에 생성하세요.",
+      "hour": 10,
+      "minute": 0,
+      "days": [
+        1,
+        3,
+        5
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tuth_marketing_commerce_1400",
+      "label": "화·목 소셜 리스닝·벤치마킹 & 상품사진·릴스",
+      "action": "dispatch",
+      "prompt": "marketer가 Ego Lite로 4060 건강·다이어트·관절·AI 트렌드 리스닝 및 유튜브 벤치마킹을 수행하고, productPhoto가 추천 제휴 상품컷을, instagram이 릴스/캐러셀 기획안을 결과물 폴더에 생성하세요.",
+      "hour": 14,
+      "minute": 0,
+      "days": [
+        2,
+        4
+      ],
+      "enabled": true
+    },
+    {
+      "id": "fri_funnel_revenue_1600",
+      "label": "금요일 경쟁사 사업해부 & 수익화·퍼널 KPI 점검",
+      "action": "dispatch",
+      "prompt": "analyst가 웰에이징/AI 벤치마크 사이트 1곳의 수익 구조를 점검하고, business(현빈)가 월 70만→100만 원 수익화 KPI 및 자가진단 퍼널 전환 개선안을 정리해 결과물 폴더에 저장하세요.",
+      "hour": 16,
+      "minute": 0,
+      "days": [
+        5
+      ],
+      "enabled": true
+    },
+    {
+      "id": "sat_global_localize_1100",
+      "label": "토요일 주간 베스트 콘텐츠 영·일·스페인어 현지화",
+      "action": "dispatch",
+      "prompt": "localizer가 이번 주 가장 성과가 좋았던 한국어 원고 또는 자막 1편을 영어·일본어·스페인어 네이티브 초안과 비교 프리뷰(loc_start→loc_check→loc_preview)로 제작하세요.",
+      "hour": 11,
+      "minute": 0,
+      "days": [
+        6
+      ],
+      "enabled": true
+    },
+    {
+      "id": "mon_accountant_calendar_0930",
+      "label": "월요일 세무 마감·증빙 누락 점검 (송상)",
+      "action": "tool",
+      "agentId": "accountant",
+      "tool": "acct_calendar",
+      "hour": 9,
+      "minute": 30,
+      "days": [
+        1
+      ],
+      "enabled": true
+    },
+    {
+      "id": "wed_youtube_analysis_1800",
+      "label": "수요일 유튜브 채널·트렌드 점검 (레오)",
+      "action": "tool",
+      "agentId": "youtube",
+      "tool": "channel_full_analysis",
+      "hour": 18,
+      "minute": 0,
+      "days": [
+        3
+      ],
+      "enabled": true
+    }
+  ]
+}

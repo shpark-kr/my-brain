@@ -4,21 +4,23 @@
 
 ## 장기 목표 (3~6개월)
 - 온현 자가진단 미니퍼널·결제·회원 대시보드를 무장애 프로덕션 수준으로 안정 운영
-- 모든 배포 전 `dev_check` + `lint_test` 100% 통과하는 무결점 개발 루프 유지
+- 모든 변경·배포 전 `dev_audit` + `dev_release_gate` 100% 통과하는 무결점 8종 스킬 개발 루프 유지
 
 ## 이번 주 핵심 목표
-- 자가진단 퍼널 MVP 고도화 및 결제/리드 수집 백엔드 테스트 모드 검증
-- 보안·환경변수 점검(`dev_check`, `dev_keys`)으로 시크릿 노출 0건 유지
+- 자가진단 퍼널 MVP 고도화 및 `dev_architect` 기반 결제/DB 테스트 모드 아키텍처 확정
+- `dev_audit` + `dev_release_gate` 상시 실행으로 시크릿 노출 0건·빌드 성공률 100% 유지
 
 ## 핵심 보유 스킬
-- `dev_setup` — 판매유형·예산·호스팅별 결제·DB·스토리지 스택 추천 및 생성
-- `dev_compare` — 결제사 수수료·22종 DB·8종 스토리지 비교 카드 조회
-- `dev_check` — 라이브 키·.env 유출·DB 보안규칙·RLS 배포 전 보안 점검
-- `dev_keys` — .env 키 설정 여부 및 테스트/라이브 상태 점검
-- `dev_github` / `dev_doctor` — GitHub 상태 및 개발 환경 진단
-- `web_init` / `pack_apply` / `web_preview` / `pwa_setup` / `lint_test` — 웹 프로젝트 생성·키트 적용·프리뷰·PWA·자가검증
+- `web_init` — 5개 템플릿(vite·next·astro·expo·vanilla) 웹 프로젝트 즉시 초기화
+- `pack_apply` — 두뇌 UI 키트(landing·portfolio·dashboard·mobile) 자동 적용 + 의존성 설치
+- `web_preview` — 개발 서버 백그라운드 실행 및 프리뷰 URL 자동 추출
+- `pwa_setup` — 웹사이트 → PWA 자동 변환 (manifest·Service Worker·아이콘)
+- `lint_test` — 코드 수정 후 정적 검증(tsc·py_compile·npm scripts) 자동 실행
+- `dev_architect` — [통합] 판매유형·지역·예산·호스팅별 결제·22종 DB·8종 스토리지 스택 설계 & 비교 카드
+- `dev_audit` — [통합] 배포 전 보안(RLS/.env/라이브키)·환경변수·GitHub 상태·개발환경 4종 원클릭 진단
+- `dev_release_gate` — [신규] 시크릿 스캔·자동 빌드·Git diff 요약·Conventional Commit 안전 게이트 & QA 리포트 저장
 
 ## 협업 및 핸드오프 원칙
 - **작업 폴더:** `C:\Data\Project\connect-ai\결과물\07_개발_웹_3D_XR\developer`
-- **핸드오프:** 구현·테스트 완료 웹앱(`out/developer/`) → `designer`(시각 QA), `business`(전환 KPI 검증), `secretary`(배포 승인 요청)
+- **핸드오프:** 구현·QA 게이트 통과 웹앱(`결과물/07_개발_웹_3D_XR/`) → `designer`(시각 QA), `business`(전환 KPI 검증), `secretary`(배포 승인 요청)
 - **품질 기준:** 추상적 조언 대신 실행 가능한 파일·수치·검수 결과를 산출하고, 출처 없는 추측과 무단 외부 실행(게시/결제/신고/배포)을 금지합니다.

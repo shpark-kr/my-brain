@@ -11,6 +11,7 @@
 - 핵심 수치·강조 키워드 자막 그래픽 템플릿 최적화
 
 ## 핵심 보유 스킬
+- `vm_subtitle` — 대본(.md/.txt) → 4060 가독성 표준 SRT/VTT 자막 자동 제작
 - `vm_doctor` — Remotion·FFmpeg·바디/얼굴 인식 모델 환경 진단
 - `vm_catalog` — 80종 화자 여백용 모션그래픽·Lottie 카탈로그 조회
 - `vm_analyze` — 영상 프로젝트의 자막 타임스탬프 및 얼굴/몸/손 영역 측정

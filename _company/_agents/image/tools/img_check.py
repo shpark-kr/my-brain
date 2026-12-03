@@ -132,6 +132,10 @@ def main():
             cand = raw_cwd if os.path.isabs(raw_cwd) else os.path.join(project_root, raw_cwd)
             if os.path.isdir(cand):
                 run_cwd = cand
+    else:
+        ws_root = str(cfg.get("_workspaceRoot", "") or "").strip()
+        if ws_root and os.path.isdir(ws_root):
+            run_cwd = ws_root
 
     cmd = [node_exe, bin_path] + cli_args
     env = os.environ.copy()
