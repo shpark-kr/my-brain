@@ -15,7 +15,8 @@
         5,
         6
       ],
-      "enabled": true
+      "enabled": true,
+      "lastFiredAt": "2026-12-06"
     },
     {
       "id": "mwf_media_factory_1000",
@@ -66,7 +67,8 @@
       "days": [
         6
       ],
-      "enabled": true
+      "enabled": true,
+      "lastFiredAt": "2026-12-05"
     },
     {
       "id": "mon_accountant_calendar_0930",
@@ -91,6 +93,18 @@
       "minute": 0,
       "days": [
         3
+      ],
+      "enabled": true
+    },
+    {
+      "id": "sun_slides_3d_xr_1500",
+      "label": "일요일 주간 발표자료·3D/XR 비주얼 & 퍼널 점검",
+      "action": "dispatch",
+      "prompt": "이번 주 5대 주제 핵심 산출물을 바탕으로 slides가 브라우저 발표 덱/PPTX 스토리보드를, three 또는 xr이 3D 인트로/가상 쇼룸 컨셉을, developer(코다리)가 자가진단 퍼널 개선 점검을 고정 결과물 폴더에 정리하세요.",
+      "hour": 15,
+      "minute": 0,
+      "days": [
+        0
       ],
       "enabled": true
     }

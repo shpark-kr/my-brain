@@ -1,0 +1,21 @@
+{
+  "cycleSeq": 0,
+  "lastPlaybookId": "",
+  "lastTopicIndex": -1,
+  "lastAgents": [
+    "youtube",
+    "business"
+  ],
+  "agents": {
+    "youtube": {
+      "lastRunAt": 1796566845436,
+      "runCount": 5,
+      "lastBrief": "최근 반복 실행됨 — 타 본부 우선 로테이션"
+    },
+    "business": {
+      "lastRunAt": 1796566845436,
+      "runCount": 5,
+      "lastBrief": "최근 반복 실행됨 — 타 본부 우선 로테이션"
+    }
+  }
+}
