@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T22:23:17.084632",
+  "updatedAt": "2026-12-08T07:00:14.353171",
   "history": [
     {
       "at": "2026-12-07T00:28:20.436949",
@@ -70,6 +70,13 @@
       "score": 100,
       "grade": "A",
       "openIssues": 0
+    },
+    {
+      "at": "2026-12-08T07:00:14.353171",
+      "file": "20261208_HUB_4060AI_통합뷰_v1.html",
+      "score": 90,
+      "grade": "A",
+      "openIssues": 2
     }
   ],
   "items": [
@@ -222,22 +229,44 @@
       "owner": "marketer",
       "status": "resolved",
       "updatedAt": "2026-12-07T22:23:16.460106"
+    },
+    {
+      "id": "IMG-02",
+      "priority": "P0",
+      "category": "실물 이미지",
+      "issue": "본문에 시각 에셋(배너/차트/카드) 0건",
+      "action": "최소 2~4종 실물 PNG(대표 배너+데이터 차트+SNS 카드) 삽입",
+      "owner": "image",
+      "status": "open",
+      "updatedAt": "2026-12-08T07:00:14.353171"
+    },
+    {
+      "id": "HUB-TOPIC-피부",
+      "priority": "P0",
+      "category": "통합 HTML 허브 누락",
+      "issue": "'피부' 주제의 산출물 5건(20261208_analyst_AI_웰에이징_ReBizReport.md, 20261207_marketer_SkinPainPointReport.md, 20261208_writer_피부노화5부작시리즈플랜_v1.md, 20261208_writer_피부노화시리즈플랜_v1.md)이 분산 .md로만 존재하며 통합 HTML 허브가 없음",
+      "action": "python growth_pdca_loop.py --build-hub 피부 실행해 하나의 통합 HTML 허브로 병합",
+      "owner": "marketer",
+      "status": "open",
+      "updatedAt": "2026-12-08T07:00:14.353171"
     }
   ],
   "topicHubAudit": [
     {
       "topic": "AI",
-      "hubCount": 0,
-      "scatteredCount": 43,
-      "otherHtmlCount": 0,
-      "hubScore": null,
-      "status": "VIOLATION (분산 .md 43건 미통합)",
-      "hubFiles": []
+      "hubCount": 1,
+      "scatteredCount": 48,
+      "otherHtmlCount": 1,
+      "hubScore": 90,
+      "status": "PASS (통합 HTML 보유)",
+      "hubFiles": [
+        "20261208_HUB_4060AI_통합뷰_v1.html"
+      ]
     },
     {
       "topic": "관절",
       "hubCount": 2,
-      "scatteredCount": 24,
+      "scatteredCount": 38,
       "otherHtmlCount": 0,
       "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
@@ -249,7 +278,7 @@
     {
       "topic": "다이어트",
       "hubCount": 2,
-      "scatteredCount": 1,
+      "scatteredCount": 2,
       "otherHtmlCount": 0,
       "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
@@ -261,7 +290,7 @@
     {
       "topic": "단백질",
       "hubCount": 1,
-      "scatteredCount": 0,
+      "scatteredCount": 3,
       "otherHtmlCount": 0,
       "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
@@ -272,8 +301,8 @@
     {
       "topic": "신진대사",
       "hubCount": 1,
-      "scatteredCount": 3,
-      "otherHtmlCount": 2,
+      "scatteredCount": 33,
+      "otherHtmlCount": 3,
       "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
       "hubFiles": [
@@ -283,10 +312,10 @@
     {
       "topic": "피부",
       "hubCount": 0,
-      "scatteredCount": 1,
-      "otherHtmlCount": 0,
+      "scatteredCount": 5,
+      "otherHtmlCount": 1,
       "hubScore": null,
-      "status": "VIOLATION (분산 .md 1건 미통합)",
+      "status": "VIOLATION (분산 .md 5건 미통합)",
       "hubFiles": []
     }
   ]
