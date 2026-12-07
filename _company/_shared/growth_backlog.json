@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:29:54.305404",
+  "updatedAt": "2026-12-07T22:23:17.084632",
   "history": [
     {
       "at": "2026-12-07T00:28:20.436949",
@@ -11,6 +11,62 @@
     {
       "at": "2026-12-07T00:29:54.305404",
       "file": "20261207_MASTER_HTML_마스터캠페인_v2.html",
+      "score": 100,
+      "grade": "A",
+      "openIssues": 0
+    },
+    {
+      "at": "2026-12-07T22:12:19.689255",
+      "file": "--scan-all (전사 주제 허브 감시)",
+      "score": 62,
+      "grade": "C",
+      "openIssues": 3
+    },
+    {
+      "at": "2026-12-07T22:13:02.309117",
+      "file": "20261207_HUB_4060관절_통합뷰_v1.html",
+      "score": 100,
+      "grade": "A",
+      "openIssues": 2
+    },
+    {
+      "at": "2026-12-07T22:13:02.443108",
+      "file": "--scan-all (전사 주제 허브 감시)",
+      "score": 75,
+      "grade": "B",
+      "openIssues": 2
+    },
+    {
+      "at": "2026-12-07T22:23:16.460106",
+      "file": "20261207_MASTER_HTML_마스터캠페인_v2.html",
+      "score": 100,
+      "grade": "A",
+      "openIssues": 0
+    },
+    {
+      "at": "2026-12-07T22:23:16.600484",
+      "file": "20261207_HUB_시리즈02_단백질섭취기준_v1.html",
+      "score": 100,
+      "grade": "A",
+      "openIssues": 0
+    },
+    {
+      "at": "2026-12-07T22:23:16.764507",
+      "file": "20261207_HUB_시리즈03_관절보호걷기근력_v1.html",
+      "score": 100,
+      "grade": "A",
+      "openIssues": 0
+    },
+    {
+      "at": "2026-12-07T22:23:16.922279",
+      "file": "20261207_HUB_시리즈04_수면코르티솔뱃살_v1.html",
+      "score": 100,
+      "grade": "A",
+      "openIssues": 0
+    },
+    {
+      "at": "2026-12-07T22:23:17.084632",
+      "file": "20261207_HUB_시리즈05_식사순서식후산책_v1.html",
       "score": 100,
       "grade": "A",
       "openIssues": 0
@@ -121,11 +177,11 @@
       "id": "GROW-02",
       "priority": "P1",
       "category": "시리즈 후속편 발행",
-      "issue": "5부작 시리즈 중 2~5편 미작성 상태",
+      "issue": "5부작 시리즈 1~5편 전원 발행 및 상호 내부링크 연결 완료",
       "action": "2편(단백질 섭취량) → 3편(50대 걷기·근력) → 4편(수면·코르티솔) → 5편(식사 순서) 순차 제작 및 상호 내부링크 연결",
       "owner": "writer",
-      "status": "open",
-      "updatedAt": "2026-12-07T00:28:20.436949"
+      "status": "resolved",
+      "updatedAt": "2026-12-07T13:22:53.884Z"
     },
     {
       "id": "GROW-03",
@@ -136,6 +192,102 @@
       "owner": "developer",
       "status": "open",
       "updatedAt": "2026-12-07T00:28:20.436949"
+    },
+    {
+      "id": "HUB-TOPIC-AI",
+      "priority": "P0",
+      "category": "통합 HTML 허브 누락",
+      "issue": "'AI' 주제의 산출물 43건(20261207_agent_IMAGE_PROMPTS_v1.md, 20261204_image_GapCostAlertGraph_v1.md, 20261204_ActionPlan_MotionAnalysis.md, 20261204_AgentTaskAssignment_MediaAssetFocus_v1.md)이 분산 .md로만 존재하며 통합 HTML 허브가 없음",
+      "action": "python growth_pdca_loop.py --build-hub AI 실행해 하나의 통합 HTML 허브로 병합",
+      "owner": "marketer",
+      "status": "resolved",
+      "updatedAt": "2026-12-07T22:23:16.460106"
+    },
+    {
+      "id": "HUB-TOPIC-관절",
+      "priority": "P0",
+      "category": "통합 HTML 허브 누락",
+      "issue": "'관절' 주제의 산출물 24건(20261206_ImageDirector_JointHealthInfographicSet.md, 20261204_youtube_AssetFlow_Direction.md, 20261204_youtube_Financial_GapCost_Dashboard_v1.md, 20261205_MediaArtifactProductionPlan_v1.md)이 분산 .md로만 존재하며 통합 HTML 허브가 없음",
+      "action": "python growth_pdca_loop.py --build-hub 관절 실행해 하나의 통합 HTML 허브로 병합",
+      "owner": "marketer",
+      "status": "resolved",
+      "updatedAt": "2026-12-07T22:13:02.309117"
+    },
+    {
+      "id": "HUB-TOPIC-다이어트",
+      "priority": "P0",
+      "category": "통합 HTML 허브 누락",
+      "issue": "'다이어트' 주제의 산출물 1건(analyst_TaskBrief_4060IndependenceScore_v1.md)이 분산 .md로만 존재하며 통합 HTML 허브가 없음",
+      "action": "python growth_pdca_loop.py --build-hub 다이어트 실행해 하나의 통합 HTML 허브로 병합",
+      "owner": "marketer",
+      "status": "resolved",
+      "updatedAt": "2026-12-07T22:23:16.460106"
+    }
+  ],
+  "topicHubAudit": [
+    {
+      "topic": "AI",
+      "hubCount": 0,
+      "scatteredCount": 43,
+      "otherHtmlCount": 0,
+      "hubScore": null,
+      "status": "VIOLATION (분산 .md 43건 미통합)",
+      "hubFiles": []
+    },
+    {
+      "topic": "관절",
+      "hubCount": 2,
+      "scatteredCount": 24,
+      "otherHtmlCount": 0,
+      "hubScore": 100,
+      "status": "PASS (통합 HTML 보유)",
+      "hubFiles": [
+        "20261207_HUB_4060관절_통합뷰_v1.html",
+        "20261207_HUB_시리즈03_관절보호걷기근력_v1.html"
+      ]
+    },
+    {
+      "topic": "다이어트",
+      "hubCount": 2,
+      "scatteredCount": 1,
+      "otherHtmlCount": 0,
+      "hubScore": 100,
+      "status": "PASS (통합 HTML 보유)",
+      "hubFiles": [
+        "20261207_HUB_시리즈02_단백질섭취기준_v1.html",
+        "20261207_HUB_시리즈04_수면코르티솔뱃살_v1.html"
+      ]
+    },
+    {
+      "topic": "단백질",
+      "hubCount": 1,
+      "scatteredCount": 0,
+      "otherHtmlCount": 0,
+      "hubScore": 100,
+      "status": "PASS (통합 HTML 보유)",
+      "hubFiles": [
+        "20261207_HUB_시리즈05_식사순서식후산책_v1.html"
+      ]
+    },
+    {
+      "topic": "신진대사",
+      "hubCount": 1,
+      "scatteredCount": 3,
+      "otherHtmlCount": 2,
+      "hubScore": 100,
+      "status": "PASS (통합 HTML 보유)",
+      "hubFiles": [
+        "20261207_MASTER_HTML_마스터캠페인_v2.html"
+      ]
+    },
+    {
+      "topic": "피부",
+      "hubCount": 0,
+      "scatteredCount": 1,
+      "otherHtmlCount": 0,
+      "hubScore": null,
+      "status": "VIOLATION (분산 .md 1건 미통합)",
+      "hubFiles": []
     }
   ]
 }
