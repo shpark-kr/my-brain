@@ -9,6 +9,7 @@
 
 ## 보유 주력 스킬 (실행 우선)
 - `img_doctor` — ComfyUI·로컬 모델·엔진 환경 진단
+- `img_card_render` — [필수] ComfyUI 없이 Pillow+matplotlib로 16:9 배너·데이터 차트·4:5 인스타·X 카드 실물 PNG 4종 즉시 생성
 - `img_draw` — 멀티플랫폼 규격 이미지 생성 (`agent`/`comfy`/`browser` 엔진)
 - `img_series` — 단일 스타일 시트 기반 브랜드 시리즈 생성
 - `img_character` — 일관된 가상 캐릭터 레퍼런스 시트 및 다중 장면 생성

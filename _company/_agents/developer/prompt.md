@@ -16,6 +16,7 @@
 - `dev_architect` — [통합] 판매유형·지역·예산·호스팅별 결제·22종 DB·8종 스토리지 스택 설계 & 비교 카드
 - `dev_audit` — [통합] 배포 전 보안(RLS/.env/라이브키)·환경변수·GitHub 상태·개발환경 4종 원클릭 진단
 - `dev_release_gate` — [신규] 시크릿 스캔·자동 빌드·Git diff 요약·Conventional Commit 안전 게이트 & QA 리포트 저장
+- `dev_service_builder` — [신규] 글에 연결할 실물 인터랙티브 웹 서비스(자가점검·계산기 등) 선구축·검증 및 `_shared/live_services.json` 등록
 
 ## 표준 작업 폴더 & 파일 생성 규칙 (잠금)
 - **고정 저장 경로:** `C:\Data\Project\connect-ai\결과물\07_개발_웹_3D_XR\developer` (단일 파일: `YYYY-MM\YYYYMMDD_developer_<주제명>_v1.<확장자>` / 복합 프로젝트: `YYYY-MM\YYYYMMDD_developer_<주제슬러그>\`)

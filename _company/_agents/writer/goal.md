@@ -7,7 +7,7 @@
 - AI 티 0%, 팩트 오류 0%의 온현 고유 웰에이징 브랜드 보이스 정착
 
 ## 이번 주 핵심 목표
-- 4060 웰에이징 핵심 주제 주 3편 이상 멀티플랫폼 초안 + `writer_humanize` + `writer_check` 통과
+- 4060 웰에이징 핵심 주제를 단발이 아닌 5편 시리즈(`writer_series_plan`)로 기획·작성하고 `writer_voice_tone` 85점 이상 통과 (아이콘 최소화 · 미구축 가짜 CTA 절대 금지)
 - 쿠팡 파트너스·애드포스트 전환용 고신뢰 비교 가이드 주 2편 작성
 
 ## 핵심 보유 스킬
@@ -17,6 +17,8 @@
 - `writer_plan` — 클릭률 높은 제목·첫 문장(후크) 기획 및 채점
 - `writer_build` — 이미지·검수 포함 preview.html 및 복사용 post.txt 빌드
 - `writer_humanize` — AI 티·번역투 탐지 및 자연화 검증
+- `writer_voice_tone` — 사용자 말투 데이터셋(`voice_dataset.jsonl`) 기준 AI티 정제·플랫폼별 톤 통일
+- `writer_series_plan` — 1개 핵심 주제 → 5~7편 연관 시리즈 트리·내부링크 구조 자동 기획
 - `writer_check` — 모든 숫자·인용·증감 표현 원본 팩트 추적 검수
 - `writer_story` — 일러스트 포함 동화·스토리북 제작
 

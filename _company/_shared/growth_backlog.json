@@ -1,0 +1,141 @@
+{
+  "updatedAt": "2026-12-07T00:29:54.305404",
+  "history": [
+    {
+      "at": "2026-12-07T00:28:20.436949",
+      "file": "20261207_MASTER_HTML_마스터캠페인_v1.html",
+      "score": 25,
+      "grade": "D",
+      "openIssues": 9
+    },
+    {
+      "at": "2026-12-07T00:29:54.305404",
+      "file": "20261207_MASTER_HTML_마스터캠페인_v2.html",
+      "score": 100,
+      "grade": "A",
+      "openIssues": 0
+    }
+  ],
+  "items": [
+    {
+      "id": "CTR-02",
+      "priority": "P0",
+      "category": "제목 CTR",
+      "issue": "제목에 AI/스팸 느낌의 과장 배지 또는 이모지 포함",
+      "action": "제목 이모지·'필독!' 제거 후 통념 반전 + 숫자 문구로 교정",
+      "owner": "writer",
+      "status": "resolved",
+      "updatedAt": "2026-12-07T00:29:54.305404"
+    },
+    {
+      "id": "IMG-01",
+      "priority": "P0",
+      "category": "실물 이미지",
+      "issue": "플레이스홀더(12건) 또는 깨진 이미지(2건) 존재",
+      "action": "image 에이전트 img_card_render.py 실행 후 실물 PNG 경로 연결",
+      "owner": "image",
+      "status": "resolved",
+      "updatedAt": "2026-12-07T00:29:54.305404"
+    },
+    {
+      "id": "TONE-01",
+      "priority": "P0",
+      "category": "아이콘·AI티",
+      "issue": "장식 아이콘/이모지 과다(24개)로 AI 작성 티 노출",
+      "action": "장식 아이콘 전면 제거(≤2개), 타이포그래피·여백·컬러 위계로 대체",
+      "owner": "designer",
+      "status": "resolved",
+      "updatedAt": "2026-12-07T00:29:54.305404"
+    },
+    {
+      "id": "TONE-02",
+      "priority": "P1",
+      "category": "HTML 품질",
+      "issue": "HTML 본문에 마크다운 **볼드** 기호 6건 그대로 노출",
+      "action": "HTML 태그(<strong>)로 변환 및 과잉 볼드 절제",
+      "owner": "writer",
+      "status": "resolved",
+      "updatedAt": "2026-12-07T00:29:54.305404"
+    },
+    {
+      "id": "TONE-03",
+      "priority": "P0",
+      "category": "말투 통일",
+      "issue": "AI 상투 표현 1건 잔존",
+      "action": "writer_voice_tone.py 및 voice_dataset.jsonl 기준 말투 교정",
+      "owner": "writer",
+      "status": "resolved",
+      "updatedAt": "2026-12-07T00:29:54.305404"
+    },
+    {
+      "id": "UX-02",
+      "priority": "P1",
+      "category": "타이포그래피",
+      "issue": "4060 권장 본문 폰트 크기(17~18px) 또는 행간(1.75+) 미명시",
+      "action": "본문 17~18px · 행간 1.75~1.85 · 명확한 헤딩 웨이트 대비 적용",
+      "owner": "designer",
+      "status": "resolved",
+      "updatedAt": "2026-12-07T00:29:54.305404"
+    },
+    {
+      "id": "SVC-01",
+      "priority": "P0",
+      "category": "가짜 CTA 차단",
+      "issue": "동작하지 않는 가짜 CTA 링크(2건: #CTA_LINK 등) 발견",
+      "action": "가짜 CTA 즉시 제거 → developer(dev_service_builder.py)로 실물 서비스 선구축 후 검증된 경로만 연결",
+      "owner": "developer",
+      "status": "resolved",
+      "updatedAt": "2026-12-07T00:29:54.305404"
+    },
+    {
+      "id": "SER-01",
+      "priority": "P1",
+      "category": "시리즈 연재",
+      "issue": "단발성 고립 문서(시리즈 목차·이전/다음 편 연결 없음)",
+      "action": "writer_series_plan.py로 5부작 시리즈 목차·다음 편 예고 링크 삽입",
+      "owner": "writer",
+      "status": "resolved",
+      "updatedAt": "2026-12-07T00:29:54.305404"
+    },
+    {
+      "id": "SEO-01",
+      "priority": "P1",
+      "category": "검색 유입(SEO)",
+      "issue": "<meta name=\"description\"> 누락으로 검색 결과 스니펫 클릭률 손실",
+      "action": "핵심 키워드 + 숫자 기준 포함 120자 내외 meta description 추가",
+      "owner": "marketer",
+      "status": "resolved",
+      "updatedAt": "2026-12-07T00:29:54.305404"
+    },
+    {
+      "id": "GROW-01",
+      "priority": "P1",
+      "category": "제목 A/B 테스트",
+      "issue": "네이버·스레드·X 클릭률(CTR) 향상을 위한 제목 2안 비교 점검 미실행",
+      "action": "매 편 발행 후 48시간 뒤 CTR/조회수 비교해 상위 훅 패턴을 voice_profile.json에 반영",
+      "owner": "marketer",
+      "status": "open",
+      "updatedAt": "2026-12-07T00:28:20.436949"
+    },
+    {
+      "id": "GROW-02",
+      "priority": "P1",
+      "category": "시리즈 후속편 발행",
+      "issue": "5부작 시리즈 중 2~5편 미작성 상태",
+      "action": "2편(단백질 섭취량) → 3편(50대 걷기·근력) → 4편(수면·코르티솔) → 5편(식사 순서) 순차 제작 및 상호 내부링크 연결",
+      "owner": "writer",
+      "status": "open",
+      "updatedAt": "2026-12-07T00:28:20.436949"
+    },
+    {
+      "id": "GROW-03",
+      "priority": "P2",
+      "category": "유입 서비스 확장",
+      "issue": "후속 시리즈별 전용 실물 도구(단백질 분배 계산기, 걷기 루틴 플래너) 추가 여지",
+      "action": "후속편 작성 전 dev_service_builder.py로 실물 도구 선구축 후 연결",
+      "owner": "developer",
+      "status": "open",
+      "updatedAt": "2026-12-07T00:28:20.436949"
+    }
+  ]
+}

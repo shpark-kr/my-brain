@@ -16,6 +16,7 @@
 - `mkt_listen` — X·스레드 타깃 키워드 실시간 소셜 리스닝
 - `mkt_benchmark` — 업로드 전 유튜브 키워드 인기 영상 벤치마킹
 - `mkt_breakdown` — 바이럴 게시물 URL 후크·구조·CTA 해부
+- `growth_pdca_loop` — 클릭수·유입(CTR) 7대 지표 감사·백로그 등록·점진 개선 루프 실행
 - `mkt_analyst` — 내 X/유튜브 채널 지표 수집 및 성과 분석
 - `mkt_inbox` — 승인 대기 중인 답글·포스트 초안 확인
 

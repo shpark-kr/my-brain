@@ -14,6 +14,8 @@
 - `writer_plan` — 클릭률 높은 제목·첫 문장(후크) 기획 및 채점
 - `writer_build` — 이미지·검수 포함 preview.html 및 복사용 post.txt 빌드
 - `writer_humanize` — AI 티·번역투 탐지 및 자연화 검증
+- `writer_voice_tone` — 사용자 말투 데이터셋(`voice_dataset.jsonl`) 기준 AI티 정제·플랫폼별 톤 통일
+- `writer_series_plan` — 1개 핵심 주제 → 5~7편 연관 시리즈 트리·내부링크 구조 자동 기획
 - `writer_check` — 모든 숫자·인용·증감 표현 원본 팩트 추적 검수
 - `writer_story` — 일러스트 포함 동화·스토리북 제작
 

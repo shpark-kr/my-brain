@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "locked": true,
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-07",
   "changePolicy": "사용자의 명시적 규칙 변경 지시가 있기 전까지 루트 폴더·카테고리·명명 규칙을 변경할 수 없습니다.",
   "lockedOutputRoot": "C:\\Data\\Project\\connect-ai\\결과물",
   "categories": [
@@ -101,5 +101,18 @@
       "test"
     ],
     "versioning": "수정본 생성 시 _v1 -> _v2 -> _v3 순차 증가 (기존 확정본 임의 덮어쓰기 금지)"
+  },
+  "unifiedHtmlHubRule": {
+    "enabled": true,
+    "requireSingleHtmlPerTopic": true,
+    "hubCategory": "03_콘텐츠_글쓰기_번역",
+    "hubFileFormat": "YYYYMMDD_HUB_<topicSlug>_통합뷰_v<N>.html",
+    "acceptedHubPatterns": [
+      "_HUB_",
+      "MASTER_HTML_"
+    ],
+    "requirePlatformTabsOrSections": true,
+    "pdcaMonitored": true,
+    "description": "플랫폼(네이버 블로그·스레드·X·인스타·유튜브·슬라이드·3D/XR·웹도구)이 다르더라도 같은 주제로 제작된 모든 산출물은 분산 .md 파일로 끝내지 않고, 반드시 하나의 통합 .html 파일에서 탭/섹션 전환으로 한눈에 볼 수 있게 구성한다."
   }
 }
