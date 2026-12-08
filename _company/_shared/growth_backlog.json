@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:00:14.353171",
+  "updatedAt": "2026-12-08T11:15:47.686198",
   "history": [
     {
       "at": "2026-12-07T00:28:20.436949",
@@ -77,6 +77,13 @@
       "score": 90,
       "grade": "A",
       "openIssues": 2
+    },
+    {
+      "at": "2026-12-08T11:15:47.686198",
+      "file": "20261208_HUB_4060피부_통합뷰_v1.html",
+      "score": 95,
+      "grade": "A",
+      "openIssues": 2
     }
   ],
   "items": [
@@ -94,11 +101,11 @@
       "id": "IMG-01",
       "priority": "P0",
       "category": "실물 이미지",
-      "issue": "플레이스홀더(12건) 또는 깨진 이미지(2건) 존재",
+      "issue": "플레이스홀더(1건) 또는 깨진 이미지(0건) 존재",
       "action": "image 에이전트 img_card_render.py 실행 후 실물 PNG 경로 연결",
       "owner": "image",
-      "status": "resolved",
-      "updatedAt": "2026-12-07T00:29:54.305404"
+      "status": "open",
+      "updatedAt": "2026-12-08T11:15:47.686198"
     },
     {
       "id": "TONE-01",
@@ -238,7 +245,7 @@
       "action": "최소 2~4종 실물 PNG(대표 배너+데이터 차트+SNS 카드) 삽입",
       "owner": "image",
       "status": "open",
-      "updatedAt": "2026-12-08T07:00:14.353171"
+      "updatedAt": "2026-12-08T11:15:47.686198"
     },
     {
       "id": "HUB-TOPIC-피부",
@@ -247,15 +254,15 @@
       "issue": "'피부' 주제의 산출물 5건(20261208_analyst_AI_웰에이징_ReBizReport.md, 20261207_marketer_SkinPainPointReport.md, 20261208_writer_피부노화5부작시리즈플랜_v1.md, 20261208_writer_피부노화시리즈플랜_v1.md)이 분산 .md로만 존재하며 통합 HTML 허브가 없음",
       "action": "python growth_pdca_loop.py --build-hub 피부 실행해 하나의 통합 HTML 허브로 병합",
       "owner": "marketer",
-      "status": "open",
-      "updatedAt": "2026-12-08T07:00:14.353171"
+      "status": "resolved",
+      "updatedAt": "2026-12-08T11:15:47.686198"
     }
   ],
   "topicHubAudit": [
     {
       "topic": "AI",
       "hubCount": 1,
-      "scatteredCount": 48,
+      "scatteredCount": 53,
       "otherHtmlCount": 1,
       "hubScore": 90,
       "status": "PASS (통합 HTML 보유)",
@@ -266,7 +273,7 @@
     {
       "topic": "관절",
       "hubCount": 2,
-      "scatteredCount": 38,
+      "scatteredCount": 39,
       "otherHtmlCount": 0,
       "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
@@ -301,7 +308,7 @@
     {
       "topic": "신진대사",
       "hubCount": 1,
-      "scatteredCount": 33,
+      "scatteredCount": 46,
       "otherHtmlCount": 3,
       "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
@@ -311,12 +318,14 @@
     },
     {
       "topic": "피부",
-      "hubCount": 0,
-      "scatteredCount": 5,
-      "otherHtmlCount": 1,
-      "hubScore": null,
-      "status": "VIOLATION (분산 .md 5건 미통합)",
-      "hubFiles": []
+      "hubCount": 1,
+      "scatteredCount": 9,
+      "otherHtmlCount": 2,
+      "hubScore": 95,
+      "status": "PASS (통합 HTML 보유)",
+      "hubFiles": [
+        "20261208_HUB_4060피부_통합뷰_v1.html"
+      ]
     }
   ]
 }
