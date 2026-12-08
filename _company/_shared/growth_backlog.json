@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:15:47.686198",
+  "updatedAt": "2026-12-08T13:30:21.938551",
   "history": [
     {
       "at": "2026-12-07T00:28:20.436949",
@@ -84,6 +84,13 @@
       "score": 95,
       "grade": "A",
       "openIssues": 2
+    },
+    {
+      "at": "2026-12-08T13:30:21.938551",
+      "file": "--scan-all (전사 주제 허브 감시)",
+      "score": 99,
+      "grade": "A",
+      "openIssues": 2
     }
   ],
   "items": [
@@ -105,7 +112,7 @@
       "action": "image 에이전트 img_card_render.py 실행 후 실물 PNG 경로 연결",
       "owner": "image",
       "status": "open",
-      "updatedAt": "2026-12-08T11:15:47.686198"
+      "updatedAt": "2026-12-08T13:30:21.938551"
     },
     {
       "id": "TONE-01",
@@ -245,7 +252,7 @@
       "action": "최소 2~4종 실물 PNG(대표 배너+데이터 차트+SNS 카드) 삽입",
       "owner": "image",
       "status": "open",
-      "updatedAt": "2026-12-08T11:15:47.686198"
+      "updatedAt": "2026-12-08T13:30:21.938551"
     },
     {
       "id": "HUB-TOPIC-피부",
@@ -262,7 +269,7 @@
     {
       "topic": "AI",
       "hubCount": 1,
-      "scatteredCount": 53,
+      "scatteredCount": 55,
       "otherHtmlCount": 1,
       "hubScore": 90,
       "status": "PASS (통합 HTML 보유)",
@@ -285,7 +292,7 @@
     {
       "topic": "다이어트",
       "hubCount": 2,
-      "scatteredCount": 2,
+      "scatteredCount": 4,
       "otherHtmlCount": 0,
       "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
@@ -308,8 +315,8 @@
     {
       "topic": "신진대사",
       "hubCount": 1,
-      "scatteredCount": 46,
-      "otherHtmlCount": 3,
+      "scatteredCount": 54,
+      "otherHtmlCount": 4,
       "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
       "hubFiles": [
@@ -319,7 +326,7 @@
     {
       "topic": "피부",
       "hubCount": 1,
-      "scatteredCount": 9,
+      "scatteredCount": 13,
       "otherHtmlCount": 2,
       "hubScore": 95,
       "status": "PASS (통합 HTML 보유)",
