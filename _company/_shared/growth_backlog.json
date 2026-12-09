@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T13:30:21.938551",
+  "updatedAt": "2026-12-09T11:42:06.749036",
   "history": [
     {
       "at": "2026-12-07T00:28:20.436949",
@@ -91,6 +91,13 @@
       "score": 99,
       "grade": "A",
       "openIssues": 2
+    },
+    {
+      "at": "2026-12-09T11:42:06.749036",
+      "file": "20261209_HUB_4060다이어트_통합뷰_v1.html",
+      "score": 90,
+      "grade": "A",
+      "openIssues": 11
     }
   ],
   "items": [
@@ -111,18 +118,18 @@
       "issue": "플레이스홀더(1건) 또는 깨진 이미지(0건) 존재",
       "action": "image 에이전트 img_card_render.py 실행 후 실물 PNG 경로 연결",
       "owner": "image",
-      "status": "open",
-      "updatedAt": "2026-12-08T13:30:21.938551"
+      "status": "resolved",
+      "updatedAt": "2026-12-09T11:42:06.749036"
     },
     {
       "id": "TONE-01",
       "priority": "P0",
       "category": "아이콘·AI티",
-      "issue": "장식 아이콘/이모지 과다(24개)로 AI 작성 티 노출",
+      "issue": "장식 아이콘/이모지 과다(4개)로 AI 작성 티 노출",
       "action": "장식 아이콘 전면 제거(≤2개), 타이포그래피·여백·컬러 위계로 대체",
       "owner": "designer",
-      "status": "resolved",
-      "updatedAt": "2026-12-07T00:29:54.305404"
+      "status": "open",
+      "updatedAt": "2026-12-09T11:42:06.749036"
     },
     {
       "id": "TONE-02",
@@ -148,11 +155,11 @@
       "id": "UX-02",
       "priority": "P1",
       "category": "타이포그래피",
-      "issue": "4060 권장 본문 폰트 크기(17~18px) 또는 행간(1.75+) 미명시",
-      "action": "본문 17~18px · 행간 1.75~1.85 · 명확한 헤딩 웨이트 대비 적용",
+      "issue": "4060 권장 본문 폰트(17~18px) 또는 행간(1.75+) 미명시",
+      "action": "본문 17~18px · 행간 1.75~1.85 적용",
       "owner": "designer",
-      "status": "resolved",
-      "updatedAt": "2026-12-07T00:29:54.305404"
+      "status": "open",
+      "updatedAt": "2026-12-09T11:42:06.749036"
     },
     {
       "id": "SVC-01",
@@ -171,18 +178,18 @@
       "issue": "단발성 고립 문서(시리즈 목차·이전/다음 편 연결 없음)",
       "action": "writer_series_plan.py로 5부작 시리즈 목차·다음 편 예고 링크 삽입",
       "owner": "writer",
-      "status": "resolved",
-      "updatedAt": "2026-12-07T00:29:54.305404"
+      "status": "open",
+      "updatedAt": "2026-12-09T11:42:06.749036"
     },
     {
       "id": "SEO-01",
       "priority": "P1",
       "category": "검색 유입(SEO)",
-      "issue": "<meta name=\"description\"> 누락으로 검색 결과 스니펫 클릭률 손실",
+      "issue": "<meta name=\"description\"> 누락",
       "action": "핵심 키워드 + 숫자 기준 포함 120자 내외 meta description 추가",
       "owner": "marketer",
-      "status": "resolved",
-      "updatedAt": "2026-12-07T00:29:54.305404"
+      "status": "open",
+      "updatedAt": "2026-12-09T11:42:06.749036"
     },
     {
       "id": "GROW-01",
@@ -252,7 +259,7 @@
       "action": "최소 2~4종 실물 PNG(대표 배너+데이터 차트+SNS 카드) 삽입",
       "owner": "image",
       "status": "open",
-      "updatedAt": "2026-12-08T13:30:21.938551"
+      "updatedAt": "2026-12-09T11:42:06.749036"
     },
     {
       "id": "HUB-TOPIC-피부",
@@ -263,13 +270,53 @@
       "owner": "marketer",
       "status": "resolved",
       "updatedAt": "2026-12-08T11:15:47.686198"
+    },
+    {
+      "id": "CTR-01",
+      "priority": "P1",
+      "category": "제목 CTR",
+      "issue": "제목에 구체적 숫자/타깃 기준이 부족함",
+      "action": "제목에 연령(4060)·기준 개수(3가지)·구체 수치 포함",
+      "owner": "writer",
+      "status": "open",
+      "updatedAt": "2026-12-09T11:42:06.749036"
+    },
+    {
+      "id": "UX-01",
+      "priority": "P1",
+      "category": "가독성",
+      "issue": "모바일 viewport 메타 누락",
+      "action": "반응형 viewport 및 4060 모바일 패딩 적용",
+      "owner": "designer",
+      "status": "open",
+      "updatedAt": "2026-12-09T11:42:06.749036"
+    },
+    {
+      "id": "SVC-02",
+      "priority": "P0",
+      "category": "실물 서비스 연동",
+      "issue": "진단/점검 문구가 있으나 검증된 실물 서비스 링크가 연결되지 않음",
+      "action": "_shared/live_services.json 등록 실물 서비스 연결 또는 실천 마무리로 대체",
+      "owner": "developer",
+      "status": "open",
+      "updatedAt": "2026-12-09T11:42:06.749036"
+    },
+    {
+      "id": "HUB-03",
+      "priority": "P2",
+      "category": "통합 HTML 구조",
+      "issue": "플랫폼별 섹션/탭 전환 구조가 명확하지 않음",
+      "action": "상단 탭 또는 플랫폼별 <section> 네비게이션 추가",
+      "owner": "designer",
+      "status": "open",
+      "updatedAt": "2026-12-09T11:42:06.749036"
     }
   ],
   "topicHubAudit": [
     {
       "topic": "AI",
       "hubCount": 1,
-      "scatteredCount": 55,
+      "scatteredCount": 64,
       "otherHtmlCount": 1,
       "hubScore": 90,
       "status": "PASS (통합 HTML 보유)",
@@ -280,7 +327,7 @@
     {
       "topic": "관절",
       "hubCount": 2,
-      "scatteredCount": 39,
+      "scatteredCount": 73,
       "otherHtmlCount": 0,
       "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
@@ -291,20 +338,21 @@
     },
     {
       "topic": "다이어트",
-      "hubCount": 2,
-      "scatteredCount": 4,
+      "hubCount": 3,
+      "scatteredCount": 12,
       "otherHtmlCount": 0,
-      "hubScore": 100,
+      "hubScore": 90,
       "status": "PASS (통합 HTML 보유)",
       "hubFiles": [
         "20261207_HUB_시리즈02_단백질섭취기준_v1.html",
-        "20261207_HUB_시리즈04_수면코르티솔뱃살_v1.html"
+        "20261207_HUB_시리즈04_수면코르티솔뱃살_v1.html",
+        "20261209_HUB_4060다이어트_통합뷰_v1.html"
       ]
     },
     {
       "topic": "단백질",
       "hubCount": 1,
-      "scatteredCount": 3,
+      "scatteredCount": 6,
       "otherHtmlCount": 0,
       "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
@@ -314,24 +362,31 @@
     },
     {
       "topic": "신진대사",
-      "hubCount": 1,
-      "scatteredCount": 54,
-      "otherHtmlCount": 4,
-      "hubScore": 100,
+      "hubCount": 2,
+      "scatteredCount": 146,
+      "otherHtmlCount": 9,
+      "hubScore": 47,
       "status": "PASS (통합 HTML 보유)",
       "hubFiles": [
-        "20261207_MASTER_HTML_마스터캠페인_v2.html"
+        "20261207_MASTER_HTML_마스터캠페인_v2.html",
+        "20261209_HUB_관절건강원스토리_통합뷰_v1.html"
       ]
     },
     {
       "topic": "피부",
-      "hubCount": 1,
-      "scatteredCount": 13,
-      "otherHtmlCount": 2,
-      "hubScore": 95,
+      "hubCount": 7,
+      "scatteredCount": 36,
+      "otherHtmlCount": 3,
+      "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
       "hubFiles": [
-        "20261208_HUB_4060피부_통합뷰_v1.html"
+        "20261208_HUB_4060피부_통합뷰_v1.html",
+        "20261208_HUB_4060피부장벽_5부작마스터통합뷰_v1.html",
+        "20261208_HUB_피부시리즈01_피부장벽속건조_v1.html",
+        "20261208_HUB_피부시리즈02_콜라겐합성원리_v1.html",
+        "20261208_HUB_피부시리즈03_광노화자외선차단_v1.html",
+        "20261208_HUB_피부시리즈04_염증노화수면항염_v1.html",
+        "20261208_HUB_피부시리즈05_아침저녁3단계루틴_v1.html"
       ]
     }
   ]
