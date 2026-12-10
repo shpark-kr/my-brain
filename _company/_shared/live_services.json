@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T10:14:24.408539",
+  "updatedAt": "2026-12-10T09:19:42.328015",
   "services": [
     {
       "id": "metabolism_check_4060",
@@ -43,6 +43,17 @@
       "relativeFromContentMonthDir": "../../07_개발_웹_3D_XR/2026-12/20261209_developer_4060신진대사자가점검_v1.html",
       "ctaLabel": "4060 신진대사 · 단백질 기준 직접 계산해 보기 (로컬 실행 도구)",
       "verifiedAt": "2026-12-09T10:14:24.331010",
+      "verification": "node --check JS syntax PASS · 0 placeholder · offline browser ready"
+    },
+    {
+      "id": "--topic=AI라이프적응도점검",
+      "title": "온현 4060 신진대사 · 근육 활성 자가점검",
+      "topic": "신진대사·근육·단백질·수면",
+      "status": "verified",
+      "filePath": "C:\\Data\\Project\\connect-ai\\결과물\\07_개발_웹_3D_XR\\2026-12\\20261210_developer_4060신진대사자가점검_v1.html",
+      "relativeFromContentMonthDir": "../../07_개발_웹_3D_XR/2026-12/20261210_developer_4060신진대사자가점검_v1.html",
+      "ctaLabel": "4060 신진대사 · 단백질 기준 직접 계산해 보기 (로컬 실행 도구)",
+      "verifiedAt": "2026-12-10T09:19:42.230883",
       "verification": "node --check JS syntax PASS · 0 placeholder · offline browser ready"
     }
   ]
