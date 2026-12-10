@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T00:16:31.053001",
+  "updatedAt": "2026-12-11T07:46:35.177640",
   "history": [
     {
       "at": "2026-12-07T00:28:20.436949",
@@ -119,6 +119,13 @@
       "score": 90,
       "grade": "A",
       "openIssues": 15
+    },
+    {
+      "at": "2026-12-11T07:46:35.177640",
+      "file": "20261211_HUB_4060관절_통합뷰_v1.html",
+      "score": 100,
+      "grade": "A",
+      "openIssues": 14
     }
   ],
   "items": [
@@ -150,7 +157,7 @@
       "action": "장식 아이콘 전면 제거(≤2개), 타이포그래피·여백·컬러 위계로 대체",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-11T00:16:31.053001"
+      "updatedAt": "2026-12-11T07:46:35.177640"
     },
     {
       "id": "TONE-02",
@@ -180,7 +187,7 @@
       "action": "본문 17~18px · 행간 1.75~1.85 적용",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-11T00:16:31.053001"
+      "updatedAt": "2026-12-11T07:46:35.177640"
     },
     {
       "id": "SVC-01",
@@ -200,7 +207,7 @@
       "action": "writer_series_plan.py로 5부작 시리즈 목차·다음 편 예고 링크 삽입",
       "owner": "writer",
       "status": "open",
-      "updatedAt": "2026-12-11T00:16:31.053001"
+      "updatedAt": "2026-12-11T07:46:35.177640"
     },
     {
       "id": "SEO-01",
@@ -210,7 +217,7 @@
       "action": "핵심 키워드 + 숫자 기준 포함 120자 내외 meta description 추가",
       "owner": "marketer",
       "status": "open",
-      "updatedAt": "2026-12-11T00:16:31.053001"
+      "updatedAt": "2026-12-11T07:46:35.177640"
     },
     {
       "id": "GROW-01",
@@ -280,7 +287,7 @@
       "action": "최소 2~4종 실물 PNG(대표 배너+데이터 차트+SNS 카드) 삽입",
       "owner": "image",
       "status": "open",
-      "updatedAt": "2026-12-11T00:16:31.053001"
+      "updatedAt": "2026-12-11T07:46:35.177640"
     },
     {
       "id": "HUB-TOPIC-피부",
@@ -300,7 +307,7 @@
       "action": "제목에 연령(4060)·기준 개수(3가지)·구체 수치 포함",
       "owner": "writer",
       "status": "open",
-      "updatedAt": "2026-12-11T00:16:31.053001"
+      "updatedAt": "2026-12-11T07:46:35.177640"
     },
     {
       "id": "UX-01",
@@ -310,7 +317,7 @@
       "action": "반응형 viewport 및 4060 모바일 패딩 적용",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-11T00:16:31.053001"
+      "updatedAt": "2026-12-11T07:46:35.177640"
     },
     {
       "id": "SVC-02",
@@ -320,7 +327,7 @@
       "action": "_shared/live_services.json 등록 실물 서비스 연결 또는 실천 마무리로 대체",
       "owner": "developer",
       "status": "open",
-      "updatedAt": "2026-12-11T00:16:31.053001"
+      "updatedAt": "2026-12-11T07:46:35.177640"
     },
     {
       "id": "HUB-03",
@@ -330,24 +337,24 @@
       "action": "상단 탭 또는 플랫폼별 <section> 네비게이션 추가",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-11T00:16:31.053001"
+      "updatedAt": "2026-12-11T07:46:35.177640"
     },
     {
       "id": "HUB-TOPIC-수면",
       "priority": "P0",
       "category": "통합 HTML 허브 누락",
-      "issue": "'수면' 주제의 산출물 5건(20261209_researcher_AI4060웰에이징데이터분석보고서.md, 20261210_researcher_4060AI트렌드보고서_v1.md, 20261210_researcher_장건강트렌드_v1.md, 20261210_writer_AI_인지건강X_v1.md)이 분산 .md로만 존재하며 통합 HTML 허브가 없음",
+      "issue": "'수면' 주제의 산출물 6건(20261209_researcher_AI4060웰에이징데이터분석보고서.md, 20261210_researcher_4060AI트렌드보고서_v1.md, 20261210_researcher_장건강트렌드_v1.md, 20261211_researcher_AI인지건강데이터분석보고서_v1.md)이 분산 .md로만 존재하며 통합 HTML 허브가 없음",
       "action": "python growth_pdca_loop.py --build-hub 수면 실행해 하나의 통합 HTML 허브로 병합",
       "owner": "marketer",
       "status": "open",
-      "updatedAt": "2026-12-11T00:16:31.053001"
+      "updatedAt": "2026-12-11T07:46:35.177640"
     }
   ],
   "topicHubAudit": [
     {
       "topic": "AI",
       "hubCount": 5,
-      "scatteredCount": 79,
+      "scatteredCount": 91,
       "otherHtmlCount": 2,
       "hubScore": 80,
       "status": "PASS (통합 HTML 보유)",
@@ -362,9 +369,9 @@
     {
       "topic": "관절",
       "hubCount": 7,
-      "scatteredCount": 113,
+      "scatteredCount": 125,
       "otherHtmlCount": 0,
-      "hubScore": 90,
+      "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
       "hubFiles": [
         "20261207_HUB_4060관절_통합뷰_v1.html",
@@ -379,7 +386,7 @@
     {
       "topic": "다이어트",
       "hubCount": 3,
-      "scatteredCount": 20,
+      "scatteredCount": 22,
       "otherHtmlCount": 1,
       "hubScore": 80,
       "status": "PASS (통합 HTML 보유)",
@@ -392,7 +399,7 @@
     {
       "topic": "단백질",
       "hubCount": 1,
-      "scatteredCount": 9,
+      "scatteredCount": 10,
       "otherHtmlCount": 0,
       "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
@@ -403,17 +410,17 @@
     {
       "topic": "수면",
       "hubCount": 0,
-      "scatteredCount": 5,
+      "scatteredCount": 6,
       "otherHtmlCount": 0,
       "hubScore": null,
-      "status": "VIOLATION (분산 .md 5건 미통합)",
+      "status": "VIOLATION (분산 .md 6건 미통합)",
       "hubFiles": []
     },
     {
       "topic": "신진대사",
       "hubCount": 2,
-      "scatteredCount": 242,
-      "otherHtmlCount": 11,
+      "scatteredCount": 267,
+      "otherHtmlCount": 12,
       "hubScore": 47,
       "status": "PASS (통합 HTML 보유)",
       "hubFiles": [
@@ -424,7 +431,7 @@
     {
       "topic": "피부",
       "hubCount": 7,
-      "scatteredCount": 72,
+      "scatteredCount": 80,
       "otherHtmlCount": 6,
       "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
