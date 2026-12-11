@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:46:35.177640",
+  "updatedAt": "2026-12-11T20:16:56.752748",
   "history": [
     {
       "at": "2026-12-07T00:28:20.436949",
@@ -126,6 +126,13 @@
       "score": 100,
       "grade": "A",
       "openIssues": 14
+    },
+    {
+      "at": "2026-12-11T20:16:56.752748",
+      "file": "20261211_HUB_4060관절_통합뷰_v1.html",
+      "score": 100,
+      "grade": "A",
+      "openIssues": 14
     }
   ],
   "items": [
@@ -157,7 +164,7 @@
       "action": "장식 아이콘 전면 제거(≤2개), 타이포그래피·여백·컬러 위계로 대체",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-11T07:46:35.177640"
+      "updatedAt": "2026-12-11T20:16:56.752748"
     },
     {
       "id": "TONE-02",
@@ -187,7 +194,7 @@
       "action": "본문 17~18px · 행간 1.75~1.85 적용",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-11T07:46:35.177640"
+      "updatedAt": "2026-12-11T20:16:56.752748"
     },
     {
       "id": "SVC-01",
@@ -207,7 +214,7 @@
       "action": "writer_series_plan.py로 5부작 시리즈 목차·다음 편 예고 링크 삽입",
       "owner": "writer",
       "status": "open",
-      "updatedAt": "2026-12-11T07:46:35.177640"
+      "updatedAt": "2026-12-11T20:16:56.752748"
     },
     {
       "id": "SEO-01",
@@ -217,7 +224,7 @@
       "action": "핵심 키워드 + 숫자 기준 포함 120자 내외 meta description 추가",
       "owner": "marketer",
       "status": "open",
-      "updatedAt": "2026-12-11T07:46:35.177640"
+      "updatedAt": "2026-12-11T20:16:56.752748"
     },
     {
       "id": "GROW-01",
@@ -287,7 +294,7 @@
       "action": "최소 2~4종 실물 PNG(대표 배너+데이터 차트+SNS 카드) 삽입",
       "owner": "image",
       "status": "open",
-      "updatedAt": "2026-12-11T07:46:35.177640"
+      "updatedAt": "2026-12-11T20:16:56.752748"
     },
     {
       "id": "HUB-TOPIC-피부",
@@ -307,7 +314,7 @@
       "action": "제목에 연령(4060)·기준 개수(3가지)·구체 수치 포함",
       "owner": "writer",
       "status": "open",
-      "updatedAt": "2026-12-11T07:46:35.177640"
+      "updatedAt": "2026-12-11T20:16:56.752748"
     },
     {
       "id": "UX-01",
@@ -317,7 +324,7 @@
       "action": "반응형 viewport 및 4060 모바일 패딩 적용",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-11T07:46:35.177640"
+      "updatedAt": "2026-12-11T20:16:56.752748"
     },
     {
       "id": "SVC-02",
@@ -327,7 +334,7 @@
       "action": "_shared/live_services.json 등록 실물 서비스 연결 또는 실천 마무리로 대체",
       "owner": "developer",
       "status": "open",
-      "updatedAt": "2026-12-11T07:46:35.177640"
+      "updatedAt": "2026-12-11T20:16:56.752748"
     },
     {
       "id": "HUB-03",
@@ -337,7 +344,7 @@
       "action": "상단 탭 또는 플랫폼별 <section> 네비게이션 추가",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-11T07:46:35.177640"
+      "updatedAt": "2026-12-11T20:16:56.752748"
     },
     {
       "id": "HUB-TOPIC-수면",
@@ -347,15 +354,15 @@
       "action": "python growth_pdca_loop.py --build-hub 수면 실행해 하나의 통합 HTML 허브로 병합",
       "owner": "marketer",
       "status": "open",
-      "updatedAt": "2026-12-11T07:46:35.177640"
+      "updatedAt": "2026-12-11T20:16:56.752748"
     }
   ],
   "topicHubAudit": [
     {
       "topic": "AI",
       "hubCount": 5,
-      "scatteredCount": 91,
-      "otherHtmlCount": 2,
+      "scatteredCount": 104,
+      "otherHtmlCount": 3,
       "hubScore": 80,
       "status": "PASS (통합 HTML 보유)",
       "hubFiles": [
@@ -369,7 +376,7 @@
     {
       "topic": "관절",
       "hubCount": 7,
-      "scatteredCount": 125,
+      "scatteredCount": 153,
       "otherHtmlCount": 0,
       "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
@@ -386,7 +393,7 @@
     {
       "topic": "다이어트",
       "hubCount": 3,
-      "scatteredCount": 22,
+      "scatteredCount": 23,
       "otherHtmlCount": 1,
       "hubScore": 80,
       "status": "PASS (통합 HTML 보유)",
@@ -419,7 +426,7 @@
     {
       "topic": "신진대사",
       "hubCount": 2,
-      "scatteredCount": 267,
+      "scatteredCount": 315,
       "otherHtmlCount": 12,
       "hubScore": 47,
       "status": "PASS (통합 HTML 보유)",
@@ -431,8 +438,8 @@
     {
       "topic": "피부",
       "hubCount": 7,
-      "scatteredCount": 80,
-      "otherHtmlCount": 6,
+      "scatteredCount": 87,
+      "otherHtmlCount": 7,
       "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
       "hubFiles": [
