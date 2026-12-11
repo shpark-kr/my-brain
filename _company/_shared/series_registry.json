@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-12T05:48:10.699656",
+  "updatedAt": "2026-12-12T08:48:31.590357",
   "series": [
+    {
+      "id": "series_topic_202612",
+      "title": "4060 --topic 실전 가이드 5부작",
+      "pillarTopic": "--topic",
+      "targetAudience": "40~60대 웰에이징 · AI 실전 독자",
+      "createdAt": "2026-12-12T08:48:31.587342",
+      "episodes": [
+        {
+          "ep": 1,
+          "title": "--topic, 흔히 놓치는 핵심 기준 3가지",
+          "keyword": "4060 --topic 기준",
+          "hook": "통념과 달리 핵심 숫자 3가지만 짚으면 절반은 해결됩니다.",
+          "status": "planned"
+        },
+        {
+          "ep": 2,
+          "title": "--topic 시작할 때 피해야 할 실수 3가지",
+          "keyword": "--topic 주의사항",
+          "hook": "열심히 해도 효과가 없다면 순서가 거꾸로일 가능성이 큽니다.",
+          "status": "planned"
+        },
+        {
+          "ep": 3,
+          "title": "하루 10분 --topic 현실 루틴표",
+          "keyword": "--topic 루틴",
+          "hook": "거창한 계획보다 매일 지킬 수 있는 최소 단위가 답입니다.",
+          "status": "planned"
+        },
+        {
+          "ep": 4,
+          "title": "--topic 도구 · 영양 · 환경 고르는 기준",
+          "keyword": "--topic 선택 기준",
+          "hook": "광고 문구 말고 성분표와 실사용 기준 2가지만 보세요.",
+          "status": "planned"
+        },
+        {
+          "ep": 5,
+          "title": "2주 점검표: --topic 변화 확인과 다음 단계",
+          "keyword": "--topic 자가점검",
+          "hook": "2주 뒤 몸의 변화를 숫자로 확인하고 루틴을 고정합니다.",
+          "status": "planned"
+        }
+      ]
+    },
     {
       "id": "series_4060_metabolism_01",
       "title": "4060 신진대사 · 근육 회복 실전 가이드 5부작",
