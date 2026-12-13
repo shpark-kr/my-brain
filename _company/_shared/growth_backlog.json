@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T03:58:05.734834",
+  "updatedAt": "2026-12-14T05:28:09.910636",
   "history": [
     {
       "at": "2026-12-07T00:28:20.436949",
@@ -175,6 +175,13 @@
       "score": 95,
       "grade": "A",
       "openIssues": 11
+    },
+    {
+      "at": "2026-12-14T05:28:09.910636",
+      "file": "20261214_HUB_4060다이어트_통합뷰_v1.html",
+      "score": 84,
+      "grade": "B",
+      "openIssues": 12
     }
   ],
   "items": [
@@ -206,7 +213,7 @@
       "action": "장식 아이콘 전면 제거(≤2개), 타이포그래피·여백·컬러 위계로 대체",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-14T03:58:05.734834"
+      "updatedAt": "2026-12-14T05:28:09.910636"
     },
     {
       "id": "TONE-02",
@@ -236,7 +243,7 @@
       "action": "본문 17~18px · 행간 1.75~1.85 적용",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-14T03:58:05.734834"
+      "updatedAt": "2026-12-14T05:28:09.910636"
     },
     {
       "id": "SVC-01",
@@ -266,7 +273,7 @@
       "action": "핵심 키워드 + 숫자 기준 포함 120자 내외 meta description 추가",
       "owner": "marketer",
       "status": "open",
-      "updatedAt": "2026-12-14T03:58:05.734834"
+      "updatedAt": "2026-12-14T05:28:09.910636"
     },
     {
       "id": "GROW-01",
@@ -336,7 +343,7 @@
       "action": "최소 2~4종 실물 PNG(대표 배너+데이터 차트+SNS 카드) 삽입",
       "owner": "image",
       "status": "open",
-      "updatedAt": "2026-12-14T03:58:05.734834"
+      "updatedAt": "2026-12-14T05:28:09.910636"
     },
     {
       "id": "HUB-TOPIC-피부",
@@ -366,7 +373,7 @@
       "action": "반응형 viewport 및 4060 모바일 패딩 적용",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-14T03:58:05.734834"
+      "updatedAt": "2026-12-14T05:28:09.910636"
     },
     {
       "id": "SVC-02",
@@ -376,7 +383,7 @@
       "action": "_shared/live_services.json 등록 실물 서비스 연결 또는 실천 마무리로 대체",
       "owner": "developer",
       "status": "open",
-      "updatedAt": "2026-12-14T03:58:05.734834"
+      "updatedAt": "2026-12-14T05:28:09.910636"
     },
     {
       "id": "HUB-03",
@@ -386,7 +393,7 @@
       "action": "상단 탭 또는 플랫폼별 <section> 네비게이션 추가",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-14T03:58:05.734834"
+      "updatedAt": "2026-12-14T05:28:09.910636"
     },
     {
       "id": "HUB-TOPIC-수면",
@@ -406,14 +413,14 @@
       "action": "naver_ai_briefing_scanner.py 결과(_shared/naver_ai_briefing_db.json) 기준 두괄식 답변·표/목록·주의사항 반영",
       "owner": "writer",
       "status": "open",
-      "updatedAt": "2026-12-14T03:58:05.734834"
+      "updatedAt": "2026-12-14T05:28:09.910636"
     }
   ],
   "topicHubAudit": [
     {
       "topic": "AI",
       "hubCount": 10,
-      "scatteredCount": 132,
+      "scatteredCount": 134,
       "otherHtmlCount": 8,
       "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
@@ -450,16 +457,17 @@
     },
     {
       "topic": "다이어트",
-      "hubCount": 4,
+      "hubCount": 5,
       "scatteredCount": 39,
-      "otherHtmlCount": 2,
-      "hubScore": 94,
+      "otherHtmlCount": 3,
+      "hubScore": 84,
       "status": "PASS (통합 HTML 보유)",
       "hubFiles": [
         "20261207_HUB_시리즈02_단백질섭취기준_v1.html",
         "20261207_HUB_시리즈04_수면코르티솔뱃살_v1.html",
         "20261209_HUB_4060다이어트_통합뷰_v1.html",
-        "20261212_HUB_4060다이어트_통합뷰_v1.html"
+        "20261212_HUB_4060다이어트_통합뷰_v1.html",
+        "20261214_HUB_4060다이어트_통합뷰_v1.html"
       ]
     },
     {
@@ -489,7 +497,7 @@
     {
       "topic": "신진대사",
       "hubCount": 3,
-      "scatteredCount": 432,
+      "scatteredCount": 434,
       "otherHtmlCount": 16,
       "hubScore": 59,
       "status": "PASS (통합 HTML 보유)",
@@ -502,7 +510,7 @@
     {
       "topic": "피부",
       "hubCount": 12,
-      "scatteredCount": 143,
+      "scatteredCount": 145,
       "otherHtmlCount": 10,
       "hubScore": 90,
       "status": "PASS (통합 HTML 보유)",
