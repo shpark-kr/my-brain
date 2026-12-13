@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T18:20:07.586534",
+  "updatedAt": "2026-12-14T03:58:05.734834",
   "history": [
     {
       "at": "2026-12-07T00:28:20.436949",
@@ -168,6 +168,13 @@
       "score": 87,
       "grade": "B",
       "openIssues": 10
+    },
+    {
+      "at": "2026-12-14T03:58:05.734834",
+      "file": "--scan-all (전사 주제 허브 감시)",
+      "score": 95,
+      "grade": "A",
+      "openIssues": 11
     }
   ],
   "items": [
@@ -199,7 +206,7 @@
       "action": "장식 아이콘 전면 제거(≤2개), 타이포그래피·여백·컬러 위계로 대체",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-13T18:20:07.586534"
+      "updatedAt": "2026-12-14T03:58:05.734834"
     },
     {
       "id": "TONE-02",
@@ -229,7 +236,7 @@
       "action": "본문 17~18px · 행간 1.75~1.85 적용",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-13T18:20:07.586534"
+      "updatedAt": "2026-12-14T03:58:05.734834"
     },
     {
       "id": "SVC-01",
@@ -248,8 +255,8 @@
       "issue": "단발성 고립 문서(시리즈 목차·이전/다음 편 연결 없음)",
       "action": "writer_series_plan.py로 5부작 시리즈 목차·다음 편 예고 링크 삽입",
       "owner": "writer",
-      "status": "open",
-      "updatedAt": "2026-12-13T18:20:07.586534"
+      "status": "resolved",
+      "updatedAt": "2026-12-14T03:58:05.734834"
     },
     {
       "id": "SEO-01",
@@ -259,7 +266,7 @@
       "action": "핵심 키워드 + 숫자 기준 포함 120자 내외 meta description 추가",
       "owner": "marketer",
       "status": "open",
-      "updatedAt": "2026-12-13T18:20:07.586534"
+      "updatedAt": "2026-12-14T03:58:05.734834"
     },
     {
       "id": "GROW-01",
@@ -329,7 +336,7 @@
       "action": "최소 2~4종 실물 PNG(대표 배너+데이터 차트+SNS 카드) 삽입",
       "owner": "image",
       "status": "open",
-      "updatedAt": "2026-12-13T18:20:07.586534"
+      "updatedAt": "2026-12-14T03:58:05.734834"
     },
     {
       "id": "HUB-TOPIC-피부",
@@ -359,7 +366,7 @@
       "action": "반응형 viewport 및 4060 모바일 패딩 적용",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-13T18:20:07.586534"
+      "updatedAt": "2026-12-14T03:58:05.734834"
     },
     {
       "id": "SVC-02",
@@ -369,7 +376,7 @@
       "action": "_shared/live_services.json 등록 실물 서비스 연결 또는 실천 마무리로 대체",
       "owner": "developer",
       "status": "open",
-      "updatedAt": "2026-12-13T18:20:07.586534"
+      "updatedAt": "2026-12-14T03:58:05.734834"
     },
     {
       "id": "HUB-03",
@@ -379,7 +386,7 @@
       "action": "상단 탭 또는 플랫폼별 <section> 네비게이션 추가",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-13T18:20:07.586534"
+      "updatedAt": "2026-12-14T03:58:05.734834"
     },
     {
       "id": "HUB-TOPIC-수면",
@@ -388,17 +395,27 @@
       "issue": "'수면' 주제의 산출물 11건(20261209_researcher_AI4060웰에이징데이터분석보고서.md, 20261210_researcher_4060AI트렌드보고서_v1.md, 20261210_researcher_장건강트렌드_v1.md, 20261211_researcher_AI인지건강데이터분석보고서_v1.md)이 분산 .md로만 존재하며 통합 HTML 허브가 없음",
       "action": "python growth_pdca_loop.py --build-hub 수면 실행해 하나의 통합 HTML 허브로 병합",
       "owner": "marketer",
+      "status": "resolved",
+      "updatedAt": "2026-12-14T03:58:05.734834"
+    },
+    {
+      "id": "GEO-01",
+      "priority": "P1",
+      "category": "네이버 AI 브리핑 GEO",
+      "issue": "20261212_HUB_인지건강_통합뷰_v1.html에 네이버 AI 브리핑 출처 공통 요소(두괄식 직답·구조화 목록/표·주의사항/Q&A) 일부 누락",
+      "action": "naver_ai_briefing_scanner.py 결과(_shared/naver_ai_briefing_db.json) 기준 두괄식 답변·표/목록·주의사항 반영",
+      "owner": "writer",
       "status": "open",
-      "updatedAt": "2026-12-13T18:20:07.586534"
+      "updatedAt": "2026-12-14T03:58:05.734834"
     }
   ],
   "topicHubAudit": [
     {
       "topic": "AI",
-      "hubCount": 9,
-      "scatteredCount": 128,
-      "otherHtmlCount": 7,
-      "hubScore": 90,
+      "hubCount": 10,
+      "scatteredCount": 132,
+      "otherHtmlCount": 8,
+      "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
       "hubFiles": [
         "20261208_HUB_4060AI_통합뷰_v1.html",
@@ -409,15 +426,16 @@
         "20261212_HUB_AI에이전트01_도구선택기준3가지_v1.html",
         "20261212_HUB_AI에이전트02_기억스킬3가지세팅_v1.html",
         "20261212_HUB_AI에이전트03_권한안전기준3주표_v1.html",
-        "20261212_HUB_AI에이전트선택세팅_3부작마스터통합뷰_v1.html"
+        "20261212_HUB_AI에이전트선택세팅_3부작마스터통합뷰_v1.html",
+        "20261213_HUB_AI업무자동화_통합뷰_v1.html"
       ]
     },
     {
       "topic": "관절",
       "hubCount": 8,
-      "scatteredCount": 224,
+      "scatteredCount": 235,
       "otherHtmlCount": 4,
-      "hubScore": 100,
+      "hubScore": 94,
       "status": "PASS (통합 HTML 보유)",
       "hubFiles": [
         "20261207_HUB_4060관절_통합뷰_v1.html",
@@ -433,9 +451,9 @@
     {
       "topic": "다이어트",
       "hubCount": 4,
-      "scatteredCount": 35,
+      "scatteredCount": 39,
       "otherHtmlCount": 2,
-      "hubScore": 100,
+      "hubScore": 94,
       "status": "PASS (통합 HTML 보유)",
       "hubFiles": [
         "20261207_HUB_시리즈02_단백질섭취기준_v1.html",
@@ -446,31 +464,34 @@
     },
     {
       "topic": "단백질",
-      "hubCount": 2,
-      "scatteredCount": 11,
+      "hubCount": 3,
+      "scatteredCount": 12,
       "otherHtmlCount": 0,
       "hubScore": 90,
       "status": "PASS (통합 HTML 보유)",
       "hubFiles": [
         "20261207_HUB_시리즈05_식사순서식후산책_v1.html",
+        "20261213_HUB_먹는콜라겐효과_통합뷰_v1.html",
         "20261213_HUB_피부회복02_콜라겐자외선염증_v1.html"
       ]
     },
     {
       "topic": "수면",
-      "hubCount": 0,
-      "scatteredCount": 11,
+      "hubCount": 1,
+      "scatteredCount": 14,
       "otherHtmlCount": 0,
-      "hubScore": null,
-      "status": "VIOLATION (분산 .md 11건 미통합)",
-      "hubFiles": []
+      "hubScore": 100,
+      "status": "PASS (통합 HTML 보유)",
+      "hubFiles": [
+        "20261213_HUB_코르티솔낮추는방법_통합뷰_v1.html"
+      ]
     },
     {
       "topic": "신진대사",
       "hubCount": 3,
-      "scatteredCount": 424,
-      "otherHtmlCount": 15,
-      "hubScore": 65,
+      "scatteredCount": 432,
+      "otherHtmlCount": 16,
+      "hubScore": 59,
       "status": "PASS (통합 HTML 보유)",
       "hubFiles": [
         "20261207_MASTER_HTML_마스터캠페인_v2.html",
@@ -480,8 +501,8 @@
     },
     {
       "topic": "피부",
-      "hubCount": 11,
-      "scatteredCount": 137,
+      "hubCount": 12,
+      "scatteredCount": 143,
       "otherHtmlCount": 10,
       "hubScore": 90,
       "status": "PASS (통합 HTML 보유)",
@@ -495,6 +516,7 @@
         "20261208_HUB_피부시리즈05_아침저녁3단계루틴_v1.html",
         "20261213_HUB_4060피부_통합뷰_v1.html",
         "20261213_HUB_4060피부장벽_3부작마스터통합뷰_v1.html",
+        "20261213_HUB_피부장벽회복방법_통합뷰_v1.html",
         "20261213_HUB_피부회복01_장벽손상속건조_v1.html",
         "20261213_HUB_피부회복03_아침저녁3단계3주표_v1.html"
       ]
