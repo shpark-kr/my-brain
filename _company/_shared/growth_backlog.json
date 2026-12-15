@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T05:28:09.910636",
+  "updatedAt": "2026-12-15T18:47:02.645649",
   "history": [
     {
       "at": "2026-12-07T00:28:20.436949",
@@ -182,6 +182,13 @@
       "score": 84,
       "grade": "B",
       "openIssues": 12
+    },
+    {
+      "at": "2026-12-15T18:47:02.645649",
+      "file": "20261215_HUB_4060AI_통합뷰_v1.html",
+      "score": 84,
+      "grade": "B",
+      "openIssues": 7
     }
   ],
   "items": [
@@ -213,7 +220,7 @@
       "action": "장식 아이콘 전면 제거(≤2개), 타이포그래피·여백·컬러 위계로 대체",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-14T05:28:09.910636"
+      "updatedAt": "2026-12-15T18:47:02.645649"
     },
     {
       "id": "TONE-02",
@@ -243,7 +250,7 @@
       "action": "본문 17~18px · 행간 1.75~1.85 적용",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-14T05:28:09.910636"
+      "updatedAt": "2026-12-15T18:47:02.645649"
     },
     {
       "id": "SVC-01",
@@ -273,7 +280,7 @@
       "action": "핵심 키워드 + 숫자 기준 포함 120자 내외 meta description 추가",
       "owner": "marketer",
       "status": "open",
-      "updatedAt": "2026-12-14T05:28:09.910636"
+      "updatedAt": "2026-12-15T18:47:02.645649"
     },
     {
       "id": "GROW-01",
@@ -343,7 +350,7 @@
       "action": "최소 2~4종 실물 PNG(대표 배너+데이터 차트+SNS 카드) 삽입",
       "owner": "image",
       "status": "open",
-      "updatedAt": "2026-12-14T05:28:09.910636"
+      "updatedAt": "2026-12-15T18:47:02.645649"
     },
     {
       "id": "HUB-TOPIC-피부",
@@ -373,7 +380,7 @@
       "action": "반응형 viewport 및 4060 모바일 패딩 적용",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-14T05:28:09.910636"
+      "updatedAt": "2026-12-15T18:47:02.645649"
     },
     {
       "id": "SVC-02",
@@ -382,8 +389,8 @@
       "issue": "진단/점검 문구가 있으나 검증된 실물 서비스 링크가 연결되지 않음",
       "action": "_shared/live_services.json 등록 실물 서비스 연결 또는 실천 마무리로 대체",
       "owner": "developer",
-      "status": "open",
-      "updatedAt": "2026-12-14T05:28:09.910636"
+      "status": "resolved",
+      "updatedAt": "2026-12-15T18:47:02.645649"
     },
     {
       "id": "HUB-03",
@@ -393,7 +400,7 @@
       "action": "상단 탭 또는 플랫폼별 <section> 네비게이션 추가",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-14T05:28:09.910636"
+      "updatedAt": "2026-12-15T18:47:02.645649"
     },
     {
       "id": "HUB-TOPIC-수면",
@@ -413,15 +420,15 @@
       "action": "naver_ai_briefing_scanner.py 결과(_shared/naver_ai_briefing_db.json) 기준 두괄식 답변·표/목록·주의사항 반영",
       "owner": "writer",
       "status": "open",
-      "updatedAt": "2026-12-14T05:28:09.910636"
+      "updatedAt": "2026-12-15T18:47:02.645649"
     }
   ],
   "topicHubAudit": [
     {
       "topic": "AI",
-      "hubCount": 10,
-      "scatteredCount": 134,
-      "otherHtmlCount": 8,
+      "hubCount": 14,
+      "scatteredCount": 157,
+      "otherHtmlCount": 9,
       "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
       "hubFiles": [
@@ -434,15 +441,19 @@
         "20261212_HUB_AI에이전트02_기억스킬3가지세팅_v1.html",
         "20261212_HUB_AI에이전트03_권한안전기준3주표_v1.html",
         "20261212_HUB_AI에이전트선택세팅_3부작마스터통합뷰_v1.html",
-        "20261213_HUB_AI업무자동화_통합뷰_v1.html"
+        "20261213_HUB_AI업무자동화_통합뷰_v1.html",
+        "20261214_HUB_AI에이전트뜻_통합뷰_v1.html",
+        "20261215_HUB_4060AI_통합뷰_v1.html",
+        "20261215_HUB_AI이미지생성무료사이트_통합뷰_v1.html",
+        "20261215_HUB_퍼플렉시티사용법_통합뷰_v1.html"
       ]
     },
     {
       "topic": "관절",
-      "hubCount": 8,
-      "scatteredCount": 235,
-      "otherHtmlCount": 4,
-      "hubScore": 94,
+      "hubCount": 9,
+      "scatteredCount": 296,
+      "otherHtmlCount": 7,
+      "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
       "hubFiles": [
         "20261207_HUB_4060관절_통합뷰_v1.html",
@@ -452,52 +463,57 @@
         "20261209_HUB_관절시리즈02_항염식단허벅지근력_v1.html",
         "20261209_HUB_관절시리즈03_일상동작3주정착_v1.html",
         "20261211_HUB_4060관절_통합뷰_v1.html",
-        "20261212_HUB_4060관절_통합뷰_v1.html"
+        "20261212_HUB_4060관절_통합뷰_v1.html",
+        "20261214_HUB_계단내려올때무릎통증_통합뷰_v1.html"
       ]
     },
     {
       "topic": "다이어트",
-      "hubCount": 5,
-      "scatteredCount": 39,
+      "hubCount": 7,
+      "scatteredCount": 53,
       "otherHtmlCount": 3,
-      "hubScore": 84,
+      "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
       "hubFiles": [
         "20261207_HUB_시리즈02_단백질섭취기준_v1.html",
         "20261207_HUB_시리즈04_수면코르티솔뱃살_v1.html",
         "20261209_HUB_4060다이어트_통합뷰_v1.html",
         "20261212_HUB_4060다이어트_통합뷰_v1.html",
-        "20261214_HUB_4060다이어트_통합뷰_v1.html"
+        "20261214_HUB_4060다이어트_통합뷰_v1.html",
+        "20261214_HUB_50대근손실예방법_통합뷰_v1.html",
+        "20261214_HUB_만성염증없애는법_통합뷰_v1.html"
       ]
     },
     {
       "topic": "단백질",
-      "hubCount": 3,
-      "scatteredCount": 12,
-      "otherHtmlCount": 0,
-      "hubScore": 90,
-      "status": "PASS (통합 HTML 보유)",
-      "hubFiles": [
-        "20261207_HUB_시리즈05_식사순서식후산책_v1.html",
-        "20261213_HUB_먹는콜라겐효과_통합뷰_v1.html",
-        "20261213_HUB_피부회복02_콜라겐자외선염증_v1.html"
-      ]
-    },
-    {
-      "topic": "수면",
-      "hubCount": 1,
-      "scatteredCount": 14,
+      "hubCount": 4,
+      "scatteredCount": 13,
       "otherHtmlCount": 0,
       "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
       "hubFiles": [
-        "20261213_HUB_코르티솔낮추는방법_통합뷰_v1.html"
+        "20261207_HUB_시리즈05_식사순서식후산책_v1.html",
+        "20261213_HUB_먹는콜라겐효과_통합뷰_v1.html",
+        "20261213_HUB_피부회복02_콜라겐자외선염증_v1.html",
+        "20261215_HUB_간헐적단식16대8방법_통합뷰_v1.html"
+      ]
+    },
+    {
+      "topic": "수면",
+      "hubCount": 2,
+      "scatteredCount": 19,
+      "otherHtmlCount": 0,
+      "hubScore": 100,
+      "status": "PASS (통합 HTML 보유)",
+      "hubFiles": [
+        "20261213_HUB_코르티솔낮추는방법_통합뷰_v1.html",
+        "20261215_HUB_갱년기불면증해결법_통합뷰_v1.html"
       ]
     },
     {
       "topic": "신진대사",
       "hubCount": 3,
-      "scatteredCount": 434,
+      "scatteredCount": 529,
       "otherHtmlCount": 16,
       "hubScore": 59,
       "status": "PASS (통합 HTML 보유)",
@@ -509,10 +525,10 @@
     },
     {
       "topic": "피부",
-      "hubCount": 12,
-      "scatteredCount": 145,
-      "otherHtmlCount": 10,
-      "hubScore": 90,
+      "hubCount": 13,
+      "scatteredCount": 182,
+      "otherHtmlCount": 11,
+      "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
       "hubFiles": [
         "20261208_HUB_4060피부_통합뷰_v1.html",
@@ -526,7 +542,8 @@
         "20261213_HUB_4060피부장벽_3부작마스터통합뷰_v1.html",
         "20261213_HUB_피부장벽회복방법_통합뷰_v1.html",
         "20261213_HUB_피부회복01_장벽손상속건조_v1.html",
-        "20261213_HUB_피부회복03_아침저녁3단계3주표_v1.html"
+        "20261213_HUB_피부회복03_아침저녁3단계3주표_v1.html",
+        "20261215_HUB_나이아신아마이드효능_통합뷰_v1.html"
       ]
     }
   ]
