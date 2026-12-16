@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:16:42.871296",
+  "updatedAt": "2026-12-17T08:16:35.874256",
   "history": [
     {
       "at": "2026-12-07T00:28:20.436949",
@@ -203,6 +203,13 @@
       "score": 84,
       "grade": "B",
       "openIssues": 9
+    },
+    {
+      "at": "2026-12-17T08:16:35.874256",
+      "file": "20261217_HUB_4060AI_통합뷰_v1.html",
+      "score": 90,
+      "grade": "A",
+      "openIssues": 9
     }
   ],
   "items": [
@@ -234,7 +241,7 @@
       "action": "장식 아이콘 전면 제거(≤2개), 타이포그래피·여백·컬러 위계로 대체",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-17T05:16:42.871296"
+      "updatedAt": "2026-12-17T08:16:35.874256"
     },
     {
       "id": "TONE-02",
@@ -264,7 +271,7 @@
       "action": "본문 17~18px · 행간 1.75~1.85 적용",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-17T05:16:42.871296"
+      "updatedAt": "2026-12-17T08:16:35.874256"
     },
     {
       "id": "SVC-01",
@@ -294,7 +301,7 @@
       "action": "핵심 키워드 + 숫자 기준 포함 120자 내외 meta description 추가",
       "owner": "marketer",
       "status": "open",
-      "updatedAt": "2026-12-17T05:16:42.871296"
+      "updatedAt": "2026-12-17T08:16:35.874256"
     },
     {
       "id": "GROW-01",
@@ -364,7 +371,7 @@
       "action": "최소 2~4종 실물 PNG(대표 배너+데이터 차트+SNS 카드) 삽입",
       "owner": "image",
       "status": "open",
-      "updatedAt": "2026-12-17T05:16:42.871296"
+      "updatedAt": "2026-12-17T08:16:35.874256"
     },
     {
       "id": "HUB-TOPIC-피부",
@@ -394,7 +401,7 @@
       "action": "반응형 viewport 및 4060 모바일 패딩 적용",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-17T05:16:42.871296"
+      "updatedAt": "2026-12-17T08:16:35.874256"
     },
     {
       "id": "SVC-02",
@@ -414,7 +421,7 @@
       "action": "상단 탭 또는 플랫폼별 <section> 네비게이션 추가",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-17T05:16:42.871296"
+      "updatedAt": "2026-12-17T08:16:35.874256"
     },
     {
       "id": "HUB-TOPIC-수면",
@@ -434,14 +441,14 @@
       "action": "naver_ai_briefing_scanner.py 결과(_shared/naver_ai_briefing_db.json) 기준 두괄식 답변·표/목록·주의사항 반영",
       "owner": "writer",
       "status": "open",
-      "updatedAt": "2026-12-17T05:16:42.871296"
+      "updatedAt": "2026-12-17T08:16:35.874256"
     }
   ],
   "topicHubAudit": [
     {
       "topic": "AI",
-      "hubCount": 18,
-      "scatteredCount": 186,
+      "hubCount": 20,
+      "scatteredCount": 196,
       "otherHtmlCount": 10,
       "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
@@ -463,13 +470,15 @@
         "20261216_HUB_MCP서버뜻_통합뷰_v1.html",
         "20261216_HUB_노션AI사용법_통합뷰_v1.html",
         "20261216_HUB_클로드AI사용법_통합뷰_v1.html",
+        "20261217_HUB_4060AI_통합뷰_v1.html",
+        "20261217_HUB_AI음악만들기무료_통합뷰_v1.html",
         "20261217_HUB_유튜브요약AI무료_통합뷰_v1.html"
       ]
     },
     {
       "topic": "관절",
       "hubCount": 10,
-      "scatteredCount": 338,
+      "scatteredCount": 342,
       "otherHtmlCount": 12,
       "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
@@ -489,7 +498,7 @@
     {
       "topic": "다이어트",
       "hubCount": 10,
-      "scatteredCount": 56,
+      "scatteredCount": 57,
       "otherHtmlCount": 3,
       "hubScore": 84,
       "status": "PASS (통합 HTML 보유)",
@@ -524,7 +533,7 @@
     },
     {
       "topic": "수면",
-      "hubCount": 3,
+      "hubCount": 4,
       "scatteredCount": 23,
       "otherHtmlCount": 0,
       "hubScore": 100,
@@ -532,13 +541,14 @@
       "hubFiles": [
         "20261213_HUB_코르티솔낮추는방법_통합뷰_v1.html",
         "20261215_HUB_갱년기불면증해결법_통합뷰_v1.html",
-        "20261215_HUB_새벽에자꾸깨는이유_통합뷰_v1.html"
+        "20261215_HUB_새벽에자꾸깨는이유_통합뷰_v1.html",
+        "20261217_HUB_눈떨림원인마그네슘_통합뷰_v1.html"
       ]
     },
     {
       "topic": "신진대사",
       "hubCount": 3,
-      "scatteredCount": 622,
+      "scatteredCount": 624,
       "otherHtmlCount": 18,
       "hubScore": 59,
       "status": "PASS (통합 HTML 보유)",
@@ -551,7 +561,7 @@
     {
       "topic": "피부",
       "hubCount": 14,
-      "scatteredCount": 238,
+      "scatteredCount": 241,
       "otherHtmlCount": 12,
       "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
