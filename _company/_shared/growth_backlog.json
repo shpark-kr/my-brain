@@ -1,13 +1,6 @@
 {
-  "updatedAt": "2026-12-18T10:36:06.316643",
+  "updatedAt": "2026-12-18T13:36:51.739442",
   "history": [
-    {
-      "at": "2026-12-07T22:12:19.689255",
-      "file": "--scan-all (전사 주제 허브 감시)",
-      "score": 62,
-      "grade": "C",
-      "openIssues": 3
-    },
     {
       "at": "2026-12-07T22:13:02.309117",
       "file": "20261207_HUB_4060관절_통합뷰_v1.html",
@@ -210,6 +203,13 @@
       "score": 90,
       "grade": "A",
       "openIssues": 9
+    },
+    {
+      "at": "2026-12-18T13:36:51.739442",
+      "file": "20261218_HUB_4060AI_통합뷰_v1.html",
+      "score": 90,
+      "grade": "A",
+      "openIssues": 9
     }
   ],
   "items": [
@@ -231,7 +231,7 @@
       "action": "image 에이전트 img_card_render.py 실행 후 실물 PNG 경로 연결",
       "owner": "image",
       "status": "open",
-      "updatedAt": "2026-12-18T10:36:06.316643"
+      "updatedAt": "2026-12-18T13:36:51.739442"
     },
     {
       "id": "TONE-01",
@@ -241,7 +241,7 @@
       "action": "장식 아이콘 전면 제거(≤2개), 타이포그래피·여백·컬러 위계로 대체",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-18T10:36:06.316643"
+      "updatedAt": "2026-12-18T13:36:51.739442"
     },
     {
       "id": "TONE-02",
@@ -271,7 +271,7 @@
       "action": "본문 17~18px · 행간 1.75~1.85 적용",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-18T10:36:06.316643"
+      "updatedAt": "2026-12-18T13:36:51.739442"
     },
     {
       "id": "SVC-01",
@@ -301,7 +301,7 @@
       "action": "핵심 키워드 + 숫자 기준 포함 120자 내외 meta description 추가",
       "owner": "marketer",
       "status": "open",
-      "updatedAt": "2026-12-18T10:36:06.316643"
+      "updatedAt": "2026-12-18T13:36:51.739442"
     },
     {
       "id": "GROW-01",
@@ -371,7 +371,7 @@
       "action": "최소 2~4종 실물 PNG(대표 배너+데이터 차트+SNS 카드) 삽입",
       "owner": "image",
       "status": "open",
-      "updatedAt": "2026-12-18T10:36:06.316643"
+      "updatedAt": "2026-12-18T13:36:51.739442"
     },
     {
       "id": "HUB-TOPIC-피부",
@@ -401,7 +401,7 @@
       "action": "반응형 viewport 및 4060 모바일 패딩 적용",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-18T10:36:06.316643"
+      "updatedAt": "2026-12-18T13:36:51.739442"
     },
     {
       "id": "SVC-02",
@@ -411,7 +411,7 @@
       "action": "_shared/live_services.json 등록 실물 서비스 연결 또는 실천 마무리로 대체",
       "owner": "developer",
       "status": "open",
-      "updatedAt": "2026-12-18T10:36:06.316643"
+      "updatedAt": "2026-12-18T13:36:51.739442"
     },
     {
       "id": "HUB-03",
@@ -421,7 +421,7 @@
       "action": "상단 탭 또는 플랫폼별 <section> 네비게이션 추가",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-18T10:36:06.316643"
+      "updatedAt": "2026-12-18T13:36:51.739442"
     },
     {
       "id": "HUB-TOPIC-수면",
@@ -441,15 +441,15 @@
       "action": "naver_ai_briefing_scanner.py 결과(_shared/naver_ai_briefing_db.json) 기준 두괄식 답변·표/목록·주의사항 반영",
       "owner": "writer",
       "status": "open",
-      "updatedAt": "2026-12-18T10:36:06.316643"
+      "updatedAt": "2026-12-18T13:36:51.739442"
     }
   ],
   "topicHubAudit": [
     {
       "topic": "AI",
-      "hubCount": 28,
-      "scatteredCount": 219,
-      "otherHtmlCount": 10,
+      "hubCount": 30,
+      "scatteredCount": 222,
+      "otherHtmlCount": 11,
       "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
       "hubFiles": [
@@ -479,6 +479,8 @@
         "20261217_HUB_캔바AI사용법_통합뷰_v1.html",
         "20261217_HUB_커서AI사용법_통합뷰_v1.html",
         "20261217_HUB_클로바노트사용법_통합뷰_v1.html",
+        "20261218_HUB_4060AI_통합뷰_v1.html",
+        "20261218_HUB_AI목소리만들기무료_통합뷰_v1.html",
         "20261218_HUB_감마AI사용법_통합뷰_v1.html",
         "20261218_HUB_코파일럿사용법_통합뷰_v1.html"
       ]
@@ -486,7 +488,7 @@
     {
       "topic": "관절",
       "hubCount": 10,
-      "scatteredCount": 414,
+      "scatteredCount": 422,
       "otherHtmlCount": 13,
       "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
@@ -506,7 +508,7 @@
     {
       "topic": "다이어트",
       "hubCount": 11,
-      "scatteredCount": 65,
+      "scatteredCount": 67,
       "otherHtmlCount": 3,
       "hubScore": 90,
       "status": "PASS (통합 HTML 보유)",
@@ -557,7 +559,7 @@
     {
       "topic": "신진대사",
       "hubCount": 4,
-      "scatteredCount": 690,
+      "scatteredCount": 698,
       "otherHtmlCount": 19,
       "hubScore": 50,
       "status": "PASS (통합 HTML 보유)",
@@ -571,7 +573,7 @@
     {
       "topic": "피부",
       "hubCount": 14,
-      "scatteredCount": 268,
+      "scatteredCount": 272,
       "otherHtmlCount": 12,
       "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
