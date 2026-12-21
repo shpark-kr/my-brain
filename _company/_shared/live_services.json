@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T05:53:21.487493",
+  "updatedAt": "2026-12-21T22:25:28.244020",
   "services": [
     {
       "id": "--topic=skin_diagnosis_4060",
@@ -185,7 +185,7 @@
       "filePath": "C:\\Data\\Project\\connect-ai\\결과물\\07_개발_웹_3D_XR\\2026-12\\20261221_developer_4060신진대사자가점검_v1.html",
       "relativeFromContentMonthDir": "../../07_개발_웹_3D_XR/2026-12/20261221_developer_4060신진대사자가점검_v1.html",
       "ctaLabel": "4060 신진대사 · 단백질 기준 직접 계산해 보기 (로컬 실행 도구)",
-      "verifiedAt": "2026-12-21T05:53:21.418858",
+      "verifiedAt": "2026-12-21T22:25:28.170206",
       "verification": "node --check JS syntax PASS · 0 placeholder · offline browser ready"
     }
   ]
