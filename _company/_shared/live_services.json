@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T13:40:18.188235",
+  "updatedAt": "2026-12-22T22:37:31.625120",
   "services": [
     {
       "id": "--topic=skin_diagnosis_4060",
@@ -208,6 +208,17 @@
       "relativeFromContentMonthDir": "../../07_개발_웹_3D_XR/2026-12/20261222_developer_4060신진대사자가점검_v1.html",
       "ctaLabel": "4060 신진대사 · 단백질 기준 직접 계산해 보기 (로컬 실행 도구)",
       "verifiedAt": "2026-12-22T13:40:18.116763",
+      "verification": "node --check JS syntax PASS · 0 placeholder · offline browser ready"
+    },
+    {
+      "id": "--topic=피부장벽강화_4060",
+      "title": "온현 4060 신진대사 · 근육 활성 자가점검",
+      "topic": "신진대사·근육·단백질·수면",
+      "status": "verified",
+      "filePath": "C:\\Data\\Project\\connect-ai\\결과물\\07_개발_웹_3D_XR\\2026-12\\20261222_developer_4060신진대사자가점검_v1.html",
+      "relativeFromContentMonthDir": "../../07_개발_웹_3D_XR/2026-12/20261222_developer_4060신진대사자가점검_v1.html",
+      "ctaLabel": "4060 신진대사 · 단백질 기준 직접 계산해 보기 (로컬 실행 도구)",
+      "verifiedAt": "2026-12-22T22:37:31.552823",
       "verification": "node --check JS syntax PASS · 0 placeholder · offline browser ready"
     }
   ]
