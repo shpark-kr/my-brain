@@ -1,13 +1,6 @@
 {
-  "updatedAt": "2026-12-22T16:51:13.898347",
+  "updatedAt": "2026-12-23T12:05:58.534359",
   "history": [
-    {
-      "at": "2026-12-09T12:57:06.617203",
-      "file": "20261209_HUB_4060다이어트_통합뷰_v1.html",
-      "score": 90,
-      "grade": "A",
-      "openIssues": 11
-    },
     {
       "at": "2026-12-09T12:57:07.226057",
       "file": "20261209_HUB_4060다이어트_통합뷰_v1.html",
@@ -210,6 +203,13 @@
       "score": 93,
       "grade": "A",
       "openIssues": 15
+    },
+    {
+      "at": "2026-12-23T12:05:58.534359",
+      "file": "20261223_HUB_4060AI_통합뷰_v1.html",
+      "score": 90,
+      "grade": "A",
+      "openIssues": 12
     }
   ],
   "items": [
@@ -231,7 +231,7 @@
       "action": "image 에이전트 img_card_render.py 실행 후 실물 PNG 경로 연결",
       "owner": "image",
       "status": "open",
-      "updatedAt": "2026-12-22T16:51:13.898347"
+      "updatedAt": "2026-12-23T12:05:58.534359"
     },
     {
       "id": "TONE-01",
@@ -241,7 +241,7 @@
       "action": "장식 아이콘 전면 제거(≤2개), 타이포그래피·여백·컬러 위계로 대체",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-22T16:51:13.898347"
+      "updatedAt": "2026-12-23T12:05:58.534359"
     },
     {
       "id": "TONE-02",
@@ -260,8 +260,8 @@
       "issue": "AI 상투 표현 1건 잔존",
       "action": "writer_voice_tone.py 및 voice_dataset.jsonl 기준 말투 교정",
       "owner": "writer",
-      "status": "open",
-      "updatedAt": "2026-12-22T16:51:13.898347"
+      "status": "resolved",
+      "updatedAt": "2026-12-23T12:05:58.534359"
     },
     {
       "id": "UX-02",
@@ -271,7 +271,7 @@
       "action": "본문 17~18px · 행간 1.75~1.85 적용",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-22T16:51:13.898347"
+      "updatedAt": "2026-12-23T12:05:58.534359"
     },
     {
       "id": "SVC-01",
@@ -301,7 +301,7 @@
       "action": "핵심 키워드 + 숫자 기준 포함 120자 내외 meta description 추가",
       "owner": "marketer",
       "status": "open",
-      "updatedAt": "2026-12-22T16:51:13.898347"
+      "updatedAt": "2026-12-23T12:05:58.534359"
     },
     {
       "id": "GROW-01",
@@ -371,7 +371,7 @@
       "action": "최소 2~4종 실물 PNG(대표 배너+데이터 차트+SNS 카드) 삽입",
       "owner": "image",
       "status": "open",
-      "updatedAt": "2026-12-22T16:51:13.898347"
+      "updatedAt": "2026-12-23T12:05:58.534359"
     },
     {
       "id": "HUB-TOPIC-피부",
@@ -401,7 +401,7 @@
       "action": "반응형 viewport 및 4060 모바일 패딩 적용",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-22T16:51:13.898347"
+      "updatedAt": "2026-12-23T12:05:58.534359"
     },
     {
       "id": "SVC-02",
@@ -411,7 +411,7 @@
       "action": "_shared/live_services.json 등록 실물 서비스 연결 또는 실천 마무리로 대체",
       "owner": "developer",
       "status": "open",
-      "updatedAt": "2026-12-22T16:51:13.898347"
+      "updatedAt": "2026-12-23T12:05:58.534359"
     },
     {
       "id": "HUB-03",
@@ -421,7 +421,7 @@
       "action": "상단 탭 또는 플랫폼별 <section> 네비게이션 추가",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-22T16:51:13.898347"
+      "updatedAt": "2026-12-23T12:05:58.534359"
     },
     {
       "id": "HUB-TOPIC-수면",
@@ -441,16 +441,16 @@
       "action": "naver_ai_briefing_scanner.py 결과(_shared/naver_ai_briefing_db.json) 기준 두괄식 답변·표/목록·주의사항 반영",
       "owner": "writer",
       "status": "open",
-      "updatedAt": "2026-12-22T16:51:13.898347"
+      "updatedAt": "2026-12-23T12:05:58.534359"
     }
   ],
   "topicHubAudit": [
     {
       "topic": "AI",
-      "hubCount": 36,
-      "scatteredCount": 262,
+      "hubCount": 38,
+      "scatteredCount": 279,
       "otherHtmlCount": 12,
-      "hubScore": 82,
+      "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
       "hubFiles": [
         "20261208_HUB_4060AI_통합뷰_v1.html",
@@ -488,14 +488,16 @@
         "20261219_HUB_AIPDF요약무료_통합뷰_v1.html",
         "20261219_HUB_챗GPT엑셀활용법_통합뷰_v1.html",
         "20261221_HUB_4060AI_통합뷰_v1.html",
-        "20261222_HUB_4060AI_통합뷰_v1.html"
+        "20261222_HUB_4060AI_통합뷰_v1.html",
+        "20261223_HUB_4060AI_통합뷰_v1.html",
+        "20261223_HUB_네이버블로그상위노출방법_통합뷰_v1.html"
       ]
     },
     {
       "topic": "관절",
       "hubCount": 11,
-      "scatteredCount": 556,
-      "otherHtmlCount": 17,
+      "scatteredCount": 594,
+      "otherHtmlCount": 18,
       "hubScore": 84,
       "status": "PASS (통합 HTML 보유)",
       "hubFiles": [
@@ -538,7 +540,7 @@
     {
       "topic": "단백질",
       "hubCount": 6,
-      "scatteredCount": 30,
+      "scatteredCount": 31,
       "otherHtmlCount": 0,
       "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
@@ -554,7 +556,7 @@
     {
       "topic": "수면",
       "hubCount": 4,
-      "scatteredCount": 31,
+      "scatteredCount": 33,
       "otherHtmlCount": 0,
       "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
@@ -568,8 +570,8 @@
     {
       "topic": "신진대사",
       "hubCount": 4,
-      "scatteredCount": 874,
-      "otherHtmlCount": 25,
+      "scatteredCount": 913,
+      "otherHtmlCount": 26,
       "hubScore": 50,
       "status": "PASS (통합 HTML 보유)",
       "hubFiles": [
@@ -582,8 +584,8 @@
     {
       "topic": "피부",
       "hubCount": 15,
-      "scatteredCount": 354,
-      "otherHtmlCount": 14,
+      "scatteredCount": 383,
+      "otherHtmlCount": 15,
       "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
       "hubFiles": [
