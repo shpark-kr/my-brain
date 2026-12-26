@@ -1,13 +1,6 @@
 {
-  "updatedAt": "2026-12-24T16:06:11.269928",
+  "updatedAt": "2026-12-26T11:35:42.955866",
   "history": [
-    {
-      "at": "2026-12-11T07:46:35.177640",
-      "file": "20261211_HUB_4060관절_통합뷰_v1.html",
-      "score": 100,
-      "grade": "A",
-      "openIssues": 14
-    },
     {
       "at": "2026-12-11T20:16:56.752748",
       "file": "20261211_HUB_4060관절_통합뷰_v1.html",
@@ -210,6 +203,13 @@
       "score": 94,
       "grade": "A",
       "openIssues": 13
+    },
+    {
+      "at": "2026-12-26T11:35:42.955866",
+      "file": "20261226_HUB_4060피부_통합뷰_v1.html",
+      "score": 84,
+      "grade": "B",
+      "openIssues": 23
     }
   ],
   "items": [
@@ -231,7 +231,7 @@
       "action": "image 에이전트 img_card_render.py 실행 후 실물 PNG 경로 연결",
       "owner": "image",
       "status": "open",
-      "updatedAt": "2026-12-24T16:06:11.269928"
+      "updatedAt": "2026-12-26T11:35:42.955866"
     },
     {
       "id": "TONE-01",
@@ -241,7 +241,7 @@
       "action": "장식 아이콘 전면 제거(≤2개), 타이포그래피·여백·컬러 위계로 대체",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-24T16:06:11.269928"
+      "updatedAt": "2026-12-26T11:35:42.955866"
     },
     {
       "id": "TONE-02",
@@ -271,7 +271,7 @@
       "action": "본문 17~18px · 행간 1.75~1.85 적용",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-24T16:06:11.269928"
+      "updatedAt": "2026-12-26T11:35:42.955866"
     },
     {
       "id": "SVC-01",
@@ -290,8 +290,8 @@
       "issue": "단발성 고립 문서(시리즈 목차·이전/다음 편 연결 없음)",
       "action": "writer_series_plan.py로 5부작 시리즈 목차·다음 편 예고 링크 삽입",
       "owner": "writer",
-      "status": "resolved",
-      "updatedAt": "2026-12-14T03:58:05.734834"
+      "status": "open",
+      "updatedAt": "2026-12-26T11:35:42.955866"
     },
     {
       "id": "SEO-01",
@@ -301,7 +301,7 @@
       "action": "핵심 키워드 + 숫자 기준 포함 120자 내외 meta description 추가",
       "owner": "marketer",
       "status": "open",
-      "updatedAt": "2026-12-24T16:06:11.269928"
+      "updatedAt": "2026-12-26T11:35:42.955866"
     },
     {
       "id": "GROW-01",
@@ -371,7 +371,7 @@
       "action": "최소 2~4종 실물 PNG(대표 배너+데이터 차트+SNS 카드) 삽입",
       "owner": "image",
       "status": "open",
-      "updatedAt": "2026-12-24T16:06:11.269928"
+      "updatedAt": "2026-12-26T11:35:42.955866"
     },
     {
       "id": "HUB-TOPIC-피부",
@@ -390,8 +390,8 @@
       "issue": "제목에 구체적 숫자/타깃 기준이 부족함",
       "action": "제목에 연령(4060)·기준 개수(3가지)·구체 수치 포함",
       "owner": "writer",
-      "status": "resolved",
-      "updatedAt": "2026-12-12T23:45:53.392437"
+      "status": "open",
+      "updatedAt": "2026-12-26T11:35:42.955866"
     },
     {
       "id": "UX-01",
@@ -401,7 +401,7 @@
       "action": "반응형 viewport 및 4060 모바일 패딩 적용",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-24T16:06:11.269928"
+      "updatedAt": "2026-12-26T11:35:42.955866"
     },
     {
       "id": "SVC-02",
@@ -411,7 +411,7 @@
       "action": "_shared/live_services.json 등록 실물 서비스 연결 또는 실천 마무리로 대체",
       "owner": "developer",
       "status": "open",
-      "updatedAt": "2026-12-24T16:06:11.269928"
+      "updatedAt": "2026-12-26T11:35:42.955866"
     },
     {
       "id": "HUB-03",
@@ -421,7 +421,7 @@
       "action": "상단 탭 또는 플랫폼별 <section> 네비게이션 추가",
       "owner": "designer",
       "status": "open",
-      "updatedAt": "2026-12-24T16:06:11.269928"
+      "updatedAt": "2026-12-26T11:35:42.955866"
     },
     {
       "id": "HUB-TOPIC-수면",
@@ -437,19 +437,39 @@
       "id": "GEO-01",
       "priority": "P1",
       "category": "네이버 AI 브리핑 GEO",
-      "issue": "20261217_HUB_4060신진대사_통합뷰_v1.html에 네이버 AI 브리핑 출처 공통 요소(두괄식 직답·구조화 목록/표·주의사항/Q&A) 일부 누락",
+      "issue": "20261224_slides_skin_hub_v2.html에 네이버 AI 브리핑 출처 공통 요소(두괄식 직답·구조화 목록/표·주의사항/Q&A) 일부 누락",
       "action": "naver_ai_briefing_scanner.py 결과(_shared/naver_ai_briefing_db.json) 기준 두괄식 답변·표/목록·주의사항 반영",
       "owner": "writer",
       "status": "open",
-      "updatedAt": "2026-12-24T16:06:11.269928"
+      "updatedAt": "2026-12-26T11:35:42.955866"
+    },
+    {
+      "id": "SEO-02",
+      "priority": "P2",
+      "category": "검색 구조",
+      "issue": "H1/H2 시맨틱 계층 불완전",
+      "action": "단일 H1 + 번호형 H2 구조 정비",
+      "owner": "writer",
+      "status": "open",
+      "updatedAt": "2026-12-26T11:35:42.955866"
+    },
+    {
+      "id": "HUB-02",
+      "priority": "P1",
+      "category": "통합 HTML 허브",
+      "issue": "20261224_slides_skin_hub_v2.html에 2개 이상 플랫폼 산출물이 통합되어 있지 않음(감지 0개)",
+      "action": "같은 주제의 블로그·SNS·슬라이드·XR 산출물을 하나의 HTML 탭/섹션에 통합",
+      "owner": "marketer",
+      "status": "open",
+      "updatedAt": "2026-12-26T11:35:42.955866"
     }
   ],
   "topicHubAudit": [
     {
       "topic": "AI",
       "hubCount": 39,
-      "scatteredCount": 295,
-      "otherHtmlCount": 12,
+      "scatteredCount": 339,
+      "otherHtmlCount": 14,
       "hubScore": 90,
       "status": "PASS (통합 HTML 보유)",
       "hubFiles": [
@@ -497,8 +517,8 @@
     {
       "topic": "관절",
       "hubCount": 11,
-      "scatteredCount": 642,
-      "otherHtmlCount": 22,
+      "scatteredCount": 717,
+      "otherHtmlCount": 24,
       "hubScore": 84,
       "status": "PASS (통합 HTML 보유)",
       "hubFiles": [
@@ -518,7 +538,7 @@
     {
       "topic": "다이어트",
       "hubCount": 13,
-      "scatteredCount": 87,
+      "scatteredCount": 93,
       "otherHtmlCount": 5,
       "hubScore": 84,
       "status": "PASS (통합 HTML 보유)",
@@ -541,7 +561,7 @@
     {
       "topic": "단백질",
       "hubCount": 6,
-      "scatteredCount": 36,
+      "scatteredCount": 44,
       "otherHtmlCount": 0,
       "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
@@ -557,7 +577,7 @@
     {
       "topic": "수면",
       "hubCount": 4,
-      "scatteredCount": 36,
+      "scatteredCount": 39,
       "otherHtmlCount": 0,
       "hubScore": 100,
       "status": "PASS (통합 HTML 보유)",
@@ -571,8 +591,8 @@
     {
       "topic": "신진대사",
       "hubCount": 4,
-      "scatteredCount": 975,
-      "otherHtmlCount": 27,
+      "scatteredCount": 1077,
+      "otherHtmlCount": 30,
       "hubScore": 50,
       "status": "PASS (통합 HTML 보유)",
       "hubFiles": [
@@ -584,10 +604,10 @@
     },
     {
       "topic": "피부",
-      "hubCount": 15,
-      "scatteredCount": 419,
-      "otherHtmlCount": 17,
-      "hubScore": 100,
+      "hubCount": 17,
+      "scatteredCount": 468,
+      "otherHtmlCount": 18,
+      "hubScore": 40,
       "status": "PASS (통합 HTML 보유)",
       "hubFiles": [
         "20261208_HUB_4060피부_통합뷰_v1.html",
@@ -604,7 +624,9 @@
         "20261213_HUB_피부회복03_아침저녁3단계3주표_v1.html",
         "20261215_HUB_나이아신아마이드효능_통합뷰_v1.html",
         "20261216_HUB_목주름없애는법_통합뷰_v1.html",
-        "20261220_HUB_글루타치온먹는시간효능_통합뷰_v1.html"
+        "20261220_HUB_글루타치온먹는시간효능_통합뷰_v1.html",
+        "20261226_HUB_4060피부_통합뷰_v1.html",
+        "20261224_slides_skin_hub_v2.html"
       ]
     }
   ]
