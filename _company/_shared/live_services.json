@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T06:23:14.551161",
+  "updatedAt": "2026-12-28T06:59:41.288582",
   "services": [
     {
       "id": "--topic=skin_diagnosis_4060",
@@ -363,6 +363,17 @@
       "ctaLabel": "4060 신진대사 · 단백질 기준 직접 계산해 보기 (로컬 실행 도구)",
       "verifiedAt": "2026-12-28T06:23:14.469644",
       "verification": "node --check JS syntax PASS · 0 placeholder · offline browser ready"
+    },
+    {
+      "id": "joint_health_check_4060",
+      "title": "온현 4060 무릎 · 관절 부담지수 자가점검",
+      "topic": "무릎·관절·연골·염증·하체근력루틴",
+      "status": "verified",
+      "filePath": "C:\\Data\\Project\\connect-ai\\결과물\\07_개발_웹_3D_XR\\2026-12\\20261228_developer_4060관절건강자가점검_v1.html",
+      "relativeFromContentMonthDir": "../../07_개발_웹_3D_XR/2026-12/20261228_developer_4060관절건강자가점검_v1.html",
+      "ctaLabel": "4060 무릎 · 관절 부담지수 자가점검 실행하기",
+      "verifiedAt": "2026-12-28T06:59:41.223533",
+      "verification": "node --check JS syntax PASS · 0 placeholder · 0 emoji · offline browser ready"
     }
   ]
 }
