@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T06:59:41.288582",
+  "updatedAt": "2026-12-28T12:22:42.826680",
   "services": [
     {
       "id": "--topic=skin_diagnosis_4060",
@@ -373,6 +373,17 @@
       "relativeFromContentMonthDir": "../../07_개발_웹_3D_XR/2026-12/20261228_developer_4060관절건강자가점검_v1.html",
       "ctaLabel": "4060 무릎 · 관절 부담지수 자가점검 실행하기",
       "verifiedAt": "2026-12-28T06:59:41.223533",
+      "verification": "node --check JS syntax PASS · 0 placeholder · 0 emoji · offline browser ready"
+    },
+    {
+      "id": "ai_workflow_priority_calc",
+      "title": "온현 AI 업무 자동화 우선순위 · 주간 절감시간 자가점검",
+      "topic": "AI·업무자동화·에이전트·우선순위·보안권한",
+      "status": "verified",
+      "filePath": "C:\\Data\\Project\\connect-ai\\결과물\\07_개발_웹_3D_XR\\2026-12\\20261228_developer_AI업무자동화우선순위계산기_v1.html",
+      "relativeFromContentMonthDir": "../../07_개발_웹_3D_XR/2026-12/20261228_developer_AI업무자동화우선순위계산기_v1.html",
+      "ctaLabel": "AI 업무 자동화 우선순위 · 주간 절감시간 직접 계산하기",
+      "verifiedAt": "2026-12-28T12:22:42.750646",
       "verification": "node --check JS syntax PASS · 0 placeholder · 0 emoji · offline browser ready"
     }
   ]
