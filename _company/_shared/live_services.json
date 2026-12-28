@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T12:22:42.826680",
+  "updatedAt": "2026-12-28T13:39:10.142768",
   "services": [
     {
       "id": "--topic=skin_diagnosis_4060",
@@ -383,7 +383,7 @@
       "filePath": "C:\\Data\\Project\\connect-ai\\결과물\\07_개발_웹_3D_XR\\2026-12\\20261228_developer_AI업무자동화우선순위계산기_v1.html",
       "relativeFromContentMonthDir": "../../07_개발_웹_3D_XR/2026-12/20261228_developer_AI업무자동화우선순위계산기_v1.html",
       "ctaLabel": "AI 업무 자동화 우선순위 · 주간 절감시간 직접 계산하기",
-      "verifiedAt": "2026-12-28T12:22:42.750646",
+      "verifiedAt": "2026-12-28T13:39:10.059179",
       "verification": "node --check JS syntax PASS · 0 placeholder · 0 emoji · offline browser ready"
     }
   ]
