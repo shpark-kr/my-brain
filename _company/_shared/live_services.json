@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:53:54.837270",
+  "updatedAt": "2026-12-30T04:23:49.731525",
   "services": [
     {
       "id": "--topic=skin_diagnosis_4060",
@@ -380,10 +380,10 @@
       "title": "온현 4060 무릎 · 관절 부담지수 자가점검",
       "topic": "무릎·관절·연골·염증·하체근력루틴",
       "status": "verified",
-      "filePath": "C:\\Data\\Project\\connect-ai\\결과물\\07_개발_웹_3D_XR\\2026-12\\20261229_developer_4060관절건강자가점검_v1.html",
-      "relativeFromContentMonthDir": "../../07_개발_웹_3D_XR/2026-12/20261229_developer_4060관절건강자가점검_v1.html",
+      "filePath": "C:\\Data\\Project\\connect-ai\\결과물\\07_개발_웹_3D_XR\\2026-12\\20261230_developer_4060관절건강자가점검_v1.html",
+      "relativeFromContentMonthDir": "../../07_개발_웹_3D_XR/2026-12/20261230_developer_4060관절건강자가점검_v1.html",
       "ctaLabel": "4060 무릎 · 관절 부담지수 자가점검 실행하기",
-      "verifiedAt": "2026-12-29T23:53:54.768646",
+      "verifiedAt": "2026-12-30T04:23:49.651008",
       "verification": "node --check JS syntax PASS · 0 placeholder · 0 emoji · offline browser ready"
     }
   ]
